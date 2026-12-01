@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.26",
+  "version": "0.9.27",
   "minimumSupportedVersion": "0.9.23",
   "mandatory": false,
-  "notes": "Clé facultative (la remorqueuse et le fardier Overdrive) : si le rôle Discord qui te donne la clé est retiré, le lanceur remplace ta clé par une clé vide du même nom. Sans la clé : plus d'achat chez le vendeur, plus d'offre de remorquage, et le fardier déjà acheté ne prend plus aucune charge. Ce que tu possèdes reste dans ta sauvegarde.",
-  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.26.exe",
-  "sizeBytes": 86574885,
-  "sha256": "44c1a6c68776be836b626b93ca007afa6e523869d9192833fb459b8920cd84d3",
-  "published": "2026-11-28"
+  "notes": "Le lanceur est tout refait : un menu à gauche (Accueil, Préparer, Logbook, Classements, Communauté, Cadeaux, Graphiques, Conduite, Aide, Réglages), une barre d'état en haut, JOUER au bas de chaque page et une seule page par sujet. « Retour » (aussi Échap, Alt+gauche et le bouton arrière de la souris) ramène à l'Accueil. Ctrl+1 à Ctrl+9 ouvrent le menu.",
+  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.27.exe",
+  "sizeBytes": 86740366,
+  "sha256": "3a062515bde7c0c671c76063becd442cd1a5f4d8c2b121773eb43709db9b6b02",
+  "published": "2026-12-01"
 }

@@ -1,0 +1,68 @@
+OVERDRIVE QUÉBEC 3.0.78 — NOTES DE MISE À JOUR
+
+Pour l'installer, jeu fermé : dans le lanceur, clique sur « Mise à jour disponible ». Seuls les modules qui changent sont téléchargés : environ 83 Mo si tu as la 3.0.77 (Camions environ 14 Mo en mise à jour partielle ; Hiver environ 65 Mo en mise à jour partielle ; Remorques (modèles 3D) environ 3 Mo en mise à jour partielle ; Base, Économie, Hiver × UGM et Remorques moins de 1 Mo chacun), environ 456 Mo si tu as encore la 3.0.76. Cette version va avec American Truck Simulator 1.62. Tes sauvegardes se chargent comme avant : tes pièces déjà posées restent les mêmes.
+
+En bref : la météo d'hiver devrait être plus variée, avec des périodes sans neige qui tombe et une tempête aux 2 heures environ. Le Peterbilt 389 a maintenant 7 châssis allongés. La lumière de cabine est à la moitié, et tu devrais revoir ton néon de ta caméra extérieure. Les cours d'entreprises et les monuments restent enneigés de loin. Le lanceur est refait. Rien de tout ça n'est encore vu en jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAUTÉS
+━━━━━━━━━━━━━━━━━━━━
+- Peterbilt 389, châssis allongés : 7 nouveaux châssis au garage. Avec couchette : « Long+ » 6x4 220 gal et 300 gal (empattement de 323 po), 8x6 300 gal et 400 gal (315 po). Cabine de jour : « Court+ » 6x4 150 gal et 200 gal (245 po), 8x6 200 gal (270 po). Les essieux et la sellette reculent, les longerons, les traverses et l'arbre suivent. Les caches, ailes, bavettes, jupes, coffres et néons de leur frère de série se posent dessus. Même prix que leur frère de série. À regarder : les câbles d'air sur les 8x6.
+- Hiver, météo : environ la moitié du temps, il ne devrait plus neiger (le sol reste blanc). Environ 28 % du temps : neige faible ou modérée. Environ 24 % : neige forte, brouillard et blizzard (10 %). Sur le serveur, un blizzard aux 2 heures en moyenne, de 10 à 15 minutes, suivi d'une accalmie. Une fois sur huit, l'attente dépasse 3 heures. La même météo partout sur la carte et pour tout le monde. En solo, l'horloge va plus vite : plus rapproché et plus court.
+- Char d'assaut et fardier (testeurs seulement, avec la clé de la remorqueuse) : le char devrait partir de 62 entreprises (425 lieux) et arriver chez 64 (489 lieux), partout où le fardier entre. Il roule seulement sur le fardier Overdrive. Il a maintenant une icône. Le fardier gagne 10 anneaux d'arrimage, des boyaux d'air rouge et bleu et une prise électrique au col. Une seule clé (1.7.0) porte tout.
+- Lanceur 0.9.27, tout refait : un menu à gauche, JOUER au bas de chaque page, une seule page par sujet, un bouton « Retour » partout, une infobulle sur chaque bouton et des textes plus gros. « Tout télécharger » lance les téléchargements un par un.
+
+━━━━━━━━━━━━━━━━━━━━
+CORRECTIFS ET AJUSTEMENTS
+━━━━━━━━━━━━━━━━━━━━
+- Cabine (barre DEL du plafond, sièges, tableau, plafonnier d'ambiance du W900 et du 389) : toutes les lumières sont à la moitié. Les places, les directions et les distances ne changent pas. La ligne lumineuse de la barre DEL baisse avec elles.
+- Néons sous les camions : pleins jusqu'à 20 m de la caméra, éteints à 40 m (avant : 10 m et 20 m). De loin, un sur trois sous les longerons reste plein jusqu'à 100 m, éteint à 150 m. En file, un convoi de 8 camions à néon devrait rester sous la limite de 480 lumières du jeu. Stationnés côte à côte, 6 camions à néon ou plus peuvent la dépasser.
+- Hiver, vitres : 16 dessins de neige refaits (neige fraîche, fondante, gouttes, gadoue). Plus d'étoiles ni de boules. On devrait voir au travers, et voir enfin l'eau de fonte. Deux fois plus de marques sur les vitres de côté.
+- Hiver, balances et péages : les traces n'étaient pas pareilles à la route (floues, comme à la balance de Logan, I-15). Elles prennent le grain de la route, sans tirets blancs. Même image aux 9 modèles de balance et aux 27 péages. Il reste un petit changement de ton à la jonction.
+- Hiver, vu de loin : passé 80 à 250 m, la cour des entreprises redevenait d'été. 201 images refaites : de loin, la cour devrait être comme de près.
+- Hiver, monuments : 60 bâtiments ont maintenant leur neige de toit, de près et de loin. Jamais sur un mur.
+- Hiver, stations-service : les traces sous l'auvent s'allongent (6 à 14 m) là où rien ne bloque.
+- Fardier Overdrive : la longueur de plancher écrite suit maintenant le modèle (une erreur du journal du jeu devrait disparaître). Dans la rallonge de 4 pi, l'élargisseur plié est dans ses supports.
+- Hiver × UGM (facultatif) : refait avec cet Hiver (la nouvelle météo aussi). Si tu n'as pas UGM, décoche « Hiver × UGM » dans la liste des mods du jeu, sinon le ciel est rose.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- La paie, les prix, les moteurs, les boîtes de vitesses, le klaxon de train, les caméras, la suspension, les freins, l'adhérence, le GPS, les feux de circulation, les trains et le trafic : les mêmes qu'en 3.0.77.
+- Le module Hiver reste obligatoire sur le serveur. Au complet, il pèse environ 8,3 Go et demande environ 3,4 Go de mémoire vidéo de plus que les images du jeu qu'il remplace.
+
+Bonne route!
+
+ENGLISH
+
+Install, game closed: in the launcher, click « Mise à jour disponible » (update available). Only the modules that change are downloaded: about 83 MB if you have 3.0.77 (Camions about 14 MB as a partial update; Winter about 65 MB as a partial update; Remorques (3D models) about 3 MB as a partial update; Base, Économie, Hiver × UGM and Remorques under 1 MB each), about 456 MB if you still have 3.0.76. This version goes with American Truck Simulator 1.62. Your saves load as before: the parts you already fitted stay the same.
+
+In short: the winter weather should be more varied, with spells without falling snow and a storm about every 2 hours. The Peterbilt 389 now has 7 stretched chassis. Cab lights are at half, and you should see your neon again from the outside camera. Company yards and landmarks stay snowy from far away. The launcher is redone. None of this is seen in game yet.
+
+New
+- Peterbilt 389, stretched chassis: 7 new chassis in the garage. Sleeper: "Long+" 6x4 220 gal and 300 gal (323 in wheelbase), 8x6 300 gal and 400 gal (315 in). Day cab: "Short+" 6x4 150 gal and 200 gal (245 in), 8x6 200 gal (270 in). The axles and the fifth wheel move back; rails, crossmembers and driveshaft follow. Their stock sister's deck plates, fenders, flaps, skirts, boxes and neons fit on them. Same price as their stock sister. To watch: the air lines on the 8x6.
+- Winter, weather: about half of the time no snow should fall (the ground stays white). About 28 % of the time: light or moderate snow. About 24 %: heavy snow, fog and blizzard (10 %). On the server, a blizzard every 2 hours on average, 10 to 15 minutes long, followed by a calm spell. One time in eight the wait goes over 3 hours. The same weather on the whole map and for everyone. In solo the clock runs faster: closer together and shorter.
+- Battle tank and lowboy (testers only, with the wrecker key): the tank should leave from 62 companies (425 places) and arrive at 64 (489 places), everywhere the lowboy gets in. It rides only on the Overdrive lowboy. It now has an icon. The lowboy gains 10 lashing rings, red and blue air hoses and an electric plug at the gooseneck. One key (1.7.0) holds everything.
+- Launcher 0.9.27, all redone: a menu on the left, JOUER at the bottom of every page, one page per topic, a "Retour" (back) button everywhere, a tooltip on every button and larger texts. "Tout télécharger" (download all) starts the downloads one by one.
+
+Fixes and adjustments
+- Cab (ceiling LED strip, seats, dash, ambient dome light of the W900 and the 389): every light is at half. Places, directions and distances do not change. The strip's lit line goes down with them.
+- Underglow neons: full up to 20 m from the camera, off at 40 m (before: 10 m and 20 m). From far away, one in three under the rails stays full up to 100 m, off at 150 m. In line, an 8-truck neon convoy should stay under the game's 480-light limit. Parked side by side, 6 neon trucks or more can go over it.
+- Winter, windows: 16 snow drawings redone (fresh, melting, drops, slush). No more stars or balls. You should see through them, and see the melt water at last. Twice as many marks on the side windows.
+- Winter, weigh stations and tolls: the tracks did not match the road (blurry, as at the Logan scale, I-15). They take the road's grain, without white dashes. Same image at the 9 scale models and the 27 tolls. A small tone step stays at the junction.
+- Winter, from far away: past 80 to 250 m the company yards turned summer again. 201 images redone: from far away the yard should look as it does up close.
+- Winter, landmarks: 60 buildings now have their roof snow, near and far. Never on a wall.
+- Winter, fuel stations: the tracks under the canopy get longer (6 to 14 m) where nothing stands in the way.
+- Overdrive lowboy: the written deck length now follows the model (a game log error should go away). In the 4 ft stretch, the folded outrigger sits in its brackets.
+- Winter × UGM (optional): rebuilt with this Winter module (the new weather too). If you do not have UGM, untick « Hiver × UGM » in the game's mod list, otherwise the sky is pink.
+
+What does not change
+- Pay, prices, engines, gearboxes, the train horn, cameras, suspension, brakes, grip, GPS, traffic lights, trains and traffic: the same as in 3.0.77.
+- The winter module stays required on the server. Whole, it is about 8.3 GB and needs about 3.4 GB more video memory than the game images it replaces.
