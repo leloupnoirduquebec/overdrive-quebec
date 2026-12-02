@@ -1,0 +1,62 @@
+OVERDRIVE QUÉBEC 3.0.79 — NOTES DE MISE À JOUR
+
+Pour l'installer, jeu fermé : dans le lanceur, clique sur « Mise à jour disponible ». Seuls les modules qui changent sont téléchargés : environ 20 Mo si tu as la 3.0.78 (Camions environ 20 Mo en mise à jour partielle ; Base et Économie moins de 1 Mo chacun), environ 100 Mo si tu as encore la 3.0.77. Cette version va avec American Truck Simulator 1.62. Tes sauvegardes se chargent comme avant : tes pièces déjà posées restent les mêmes.
+
+En bref : une version pour le Peterbilt 389. Les 3 cabines (cabine de jour, Low Roof, Ultra) devraient offrir les mêmes pièces quand elles tiennent, et chaque cabine montre seulement ses châssis. 13 nouvelles pièces, d'après des photos de vrais 389. Rien de tout ça n'est encore vu en jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAUTÉS
+━━━━━━━━━━━━━━━━━━━━
+- Peterbilt 389, cabine de jour : 4 châssis longs, 6x4 de 323 po et 8x6 de 315 po, chacun aussi en 400 gal (2 réservoirs de 200 gal). Leurs jupes, plaques de pont, marchepied et néons suivent.
+- Peterbilt 389, nouvelles pièces (peintes, chromées ou inox selon la pièce) : cheminées « annelées » 7 et 8 po (gros trous en haut, gaine noire à nervures ; chrome ou bout bleui), filtre à air à bandes chromées, grand miroir carré chromé, marchepied à plaques antidérapantes, calandre à 7 grosses barres, phares carrés doubles 4 x 6 po (22 calandres), visière trouée (6 trous de 4,5 po avec grillage), visière de lunette arrière (cabine de jour et Low Roof), 2 catadioptres rouges carrés sur le pare-chocs large du jeu, ailes peintes avec une bande noire.
+- Peterbilt 389, nouveaux feux : 7 feux rouges au dos de la cabine (avec les feux de position) ; un panneau arrière entre les ailes avec 5 feux ronds rouges (position et frein) ; une jupe derrière le réservoir avec une bande DEL ambre (position), là où le châssis a la place.
+
+━━━━━━━━━━━━━━━━━━━━
+CORRECTIFS ET AJUSTEMENTS
+━━━━━━━━━━━━━━━━━━━━
+- Peterbilt 389, châssis : chaque cabine montre seulement les châssis qui lui vont (cabine de jour 15, Low Roof 16, Ultra 16). Choisir un châssis ne devrait plus changer la cabine. La cabine de jour a ses châssis longs et 400 gal ; l'Ultra a maintenant nos châssis longs et nos 400 gal, comme le Low Roof.
+- Peterbilt 389, racks : nos 22 racks de la cabine de jour et de l'Ultra (dont ceux à portes en plaque diamant) n'étaient jamais offerts : ils le sont. Sur ces racks, la barre DEL 85 po (elle dépassait) n'est plus offerte : achète « OD Attache barre 72 », puis la barre 72 po. Le Low Roof garde sa barre 85 po.
+- Peterbilt 389, pare-buffles : nos 10 pare-buffles vont sur 9 pare-chocs de plus, sur les 3 cabines. Ceux du jeu vont aussi sur les pare-chocs 03 et 04.
+- Peterbilt 389 : la plaque de pont de la cabine de jour Court+ s'arrête au bout du châssis (elle dépassait). Les bavettes avant ont 17 po (avant : 13,3 po). Les noms « Plaque de pont », « Panneaux de cabine » et « Boîte à marches » remplacent od_deck, od_cabpnl et od_tkstep.
+- Panneaux de cabine (od_cabpnl) : retirés du garage sur tous les camions. Si ton camion en a, il les garde.
+- Garage, tous les camions : les points des pièces extérieures (pare-soleil, filtres, déflecteur, rack, câbles de remorque, antennes) se voient seulement de l'extérieur, et celui de la lumière de cabine seulement de l'intérieur.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Communauté, Hiver, Hiver × UGM, Météo, Physique, Remorques et Remorques (modèles 3D) : les mêmes qu'en 3.0.78, rien à télécharger pour eux.
+- La paie, les moteurs, les boîtes de vitesses, la suspension, les freins, l'adhérence, la météo d'hiver, les trains et le trafic : les mêmes qu'en 3.0.78.
+- Le module Hiver reste obligatoire sur le serveur. Le lanceur reste à 0.9.27.
+
+Bonne route!
+
+ENGLISH
+
+Install, game closed: in the launcher, click « Mise à jour disponible » (update available). Only the modules that change are downloaded: about 20 MB if you have 3.0.78 (Camions about 20 MB as a partial update; Base and Économie under 1 MB each), about 100 MB if you still have 3.0.77. This version goes with American Truck Simulator 1.62. Your saves load as before: the parts you already fitted stay the same.
+
+In short: a Peterbilt 389 version. The 3 cabs (day cab, Low Roof, Ultra) should offer the same parts wherever they fit, and each cab shows only its own chassis. 13 new parts, from photos of real 389s. None of this is seen in game yet.
+
+New
+- Peterbilt 389, day cab: 4 long chassis, 6x4 at 323 in and 8x6 at 315 in, each also with 400 gal (2 tanks of 200 gal). Their skirts, deck plates, step box and neons follow.
+- Peterbilt 389, new parts (painted, chrome or stainless as the part goes): « ringed » 7 and 8 in stacks (big holes at the top, black ribbed heat shield; chrome or blued tip), air cleaner with chrome bands, big square chrome mirror, step with grip plates, grille with 7 big bars, dual square 4 x 6 in headlights (22 grilles), holed visor (6 holes of 4.5 in with mesh), rear-window visor (day cab and Low Roof), 2 square red reflectors on the game's wide bumper, painted fenders with a black band.
+- Peterbilt 389, new lamps: 7 red lamps on the back of the cab (with the parking lights); a rear panel between the fenders with 5 round red lamps (parking and brake); a skirt behind the tank with an amber LED strip (parking), where the chassis has room.
+
+Fixes and adjustments
+- Peterbilt 389, chassis: each cab shows only the chassis that fit it (day cab 15, Low Roof 16, Ultra 16). Picking a chassis should no longer change the cab. The day cab has its own long and 400 gal chassis; the Ultra now has our long and 400 gal chassis, as the Low Roof does.
+- Peterbilt 389, racks: our 22 day cab and Ultra racks (diamond plate doors among them) were never offered: they are now. On those racks the 85 in LED bar (it stuck out) is no longer offered: buy « OD Attache barre 72 » (72 in bar mount), then the 72 in bar. The Low Roof keeps its 85 in bar.
+- Peterbilt 389, bull bars: our 10 bull bars fit 9 more bumpers, on all 3 cabs. The game's own also fit bumpers 03 and 04.
+- Peterbilt 389: the deck plate of the Short+ day cab stops at the end of the frame (it stuck out). The front mud flaps are 17 in (before: 13.3 in). The names « Plaque de pont » (deck plate), « Panneaux de cabine » (cab panels) and « Boîte à marches » (step box) replace od_deck, od_cabpnl and od_tkstep.
+- Cab panels (od_cabpnl): removed from the garage on every truck. If your truck has them, it keeps them.
+- Garage, every truck: the points of the outside parts (sun visor, filters, deflector, rack, trailer cables, antennas) show only from outside, and the cab light's only from inside.
+
+What does not change
+- Communauté, Winter, Hiver × UGM, Météo, Physique, Remorques and Remorques (3D models): the same as in 3.0.78, nothing to download for them.
+- Pay, engines, gearboxes, suspension, brakes, grip, winter weather, trains and traffic: the same as in 3.0.78.
+- The winter module stays required on the server. The launcher stays at 0.9.27.
