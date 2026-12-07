@@ -53,6 +53,66 @@
   },
   "news": [
     {
+      "date": "2026-12-07",
+      "title": "Overdrive Québec 3.0.80 : Noël dans les villes, un mod par camion et l'hiver avec les ciels d'UGM",
+      "text": "Rien n'est encore vu en jeu : tout ce qui suit devrait marcher comme décrit. Nouveautés : les décorations de Noël dans les villes (guirlandes de vraies ampoules colorées, sapins décorés, lampadaires), un mod par camion (le Peterbilt 389, le Kenworth W900, la dépanneuse, la benne et chaque camion du jeu ont leur propre module, mêmes pièces et mêmes noms), et les ciels d'hiver de l'Ultimate Graphics Mod dans le module Hiver : le mod facultatif Hiver × UGM disparaît et l'Ultimate Graphics Mod devient obligatoire. Les gyrophares et le kit du 389 utilisent moins de lumières pour le même rendu, et le garage ne montre que les pièces qui vont sur la cabine et le châssis choisis. Cette version retire des pièces (néons, anciens moteurs, anciennes cheminées et plus) : vends ou change-les dans un garage AVANT la mise à jour ; le lanceur t'explique quoi faire. Les détails sont dans les notes complètes. Tes sauvegardes se chargent comme avant. Téléchargement : environ 875 Mo si tu as la 3.0.79. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
+      "popup": false,
+      "notes": {
+        "file": "notes/overdrive-3.0.80.txt",
+        "sha256": "1939ca5ccdff835bdcdf56e13fcf389fd75abed98f951ddd1fd6dd97914b542e",
+        "sizeBytes": 8329
+      },
+      "image": {
+        "file": "affiches/affiche-3.0.80.png",
+        "sha256": "6a1ad5392610a608c78ecb52882e392bb32886596d4573b9ab68954a255d5ae5",
+        "sizeBytes": 282607
+      },
+      "withdrawn": [
+        {
+          "fr": "néons (underglow)",
+          "en": "underglow neon lights"
+        },
+        {
+          "fr": "bande DEL de plaque et éclairage d'ambiance de la cabine",
+          "en": "plate LED strip and cab ambient lighting"
+        },
+        {
+          "fr": "anciens moteurs hors catalogue",
+          "en": "old off-catalogue engines"
+        },
+        {
+          "fr": "anciennes cheminées (plus de 8 po)",
+          "en": "old stacks (over 8 in)"
+        },
+        {
+          "fr": "anciens tableaux de bord « Chromé »",
+          "en": "old « Chromé » dashboards"
+        },
+        {
+          "fr": "anciennes pièces de la dépanneuse W900 et racks 0.1.0",
+          "en": "old W900 wrecker parts and 0.1.0 racks"
+        },
+        {
+          "fr": "anciennes pièces violettes (Mauve) du W900",
+          "en": "old W900 purple (Mauve) kit parts"
+        },
+        {
+          "fr": "pièces du 389 qui ne vont pas sur la cabine ou le châssis choisi",
+          "en": "389 parts that do not fit the chosen cab or chassis"
+        },
+        {
+          "fr": "panneaux de cabine du 389",
+          "en": "389 cab panels"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Lanceur 0.9.28 : conditions d'utilisation, Ultimate Graphics Mod obligatoire et message des pièces retirées",
+      "text": "Une seule acceptation des conditions d'utilisation, obligatoire, avec une case pour afficher ton nom dans les classements (décochée : « Joueur inconnu »). Deux classements : amendes activées et non activées. L'Ultimate Graphics Mod est obligatoire pour l'hiver : le lanceur vérifie qu'il est installé et actif, et te le dit clairement sinon. Quand une version retire des pièces, une fenêtre t'explique quoi faire ; le lanceur ne touche jamais à ton profil. Tes réglages et ton Logbook restent. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
+      "popup": false
+    },
+    {
       "date": "2026-12-02",
       "title": "Overdrive Québec 3.0.79 : les mêmes pièces sur les 3 cabines du Peterbilt 389, 13 nouvelles pièces et des correctifs",
       "text": "Rien n'est encore vu en jeu : tout ce qui suit devrait marcher comme décrit. Une version pour le Peterbilt 389 : les 3 cabines (cabine de jour, Low Roof, Ultra) devraient offrir les mêmes pièces quand elles tiennent, et chaque cabine montre seulement ses châssis. Nouveautés : des châssis longs et 400 gal pour la cabine de jour, et 13 nouvelles pièces d'après des photos de vrais 389 (cheminées annelées, phares carrés doubles, calandre à grosses barres, grand miroir carré, panneau arrière à feux, jupe de réservoir à DEL, et plus). Correctifs : nos racks de la cabine de jour et de l'Ultra sont enfin offerts (avec une attache pour la barre 72 po), nos pare-buffles vont sur plus de pare-chocs, la plaque de pont et les bavettes avant sont ajustées. Les panneaux de cabine (od_cabpnl) quittent le garage ; si ton camion en a, il les garde. Les détails sont dans les notes complètes. Tes sauvegardes se chargent comme avant. Téléchargement : environ 20 Mo si tu as la 3.0.78. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
@@ -1340,78 +1400,78 @@
     },
     {
       "name": "Overdrive Québec — Communauté",
-      "version": "3.0.71",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-communaute.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-communaute-3.0.71.scs",
-      "sha256": "6dc4495ce45b3d992ceb2c83ef19863c62414057b6f9fd3768a6fce25af39478",
-      "sizeBytes": 71849070,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-communaute-3.0.80.scs",
+      "sha256": "fac263122173daccfa8e0a7ca2cf10f1b1cfa302867ea138851c753fb63e1ebf",
+      "sizeBytes": 50479712,
       "required": true,
       "loadOrder": 70
     },
     {
       "name": "Overdrive Québec — Base",
-      "version": "3.0.79",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-base.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.79.scs",
-      "sha256": "65209437d4374cb8fa8f751ca8540033cd90787827f75263f5782b9bcb34a5f5",
-      "sizeBytes": 4737315,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.80.scs",
+      "sha256": "927fdc1b57735d9ddc9846891e34031140ab11d7f3bfdd5248aacce7a2e5a938",
+      "sizeBytes": 4665835,
       "required": true,
       "loadOrder": 71
     },
     {
       "name": "Overdrive Québec — Remorques (modèles 3D)",
-      "version": "3.0.78",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-remorques-modeles.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-modeles-3.0.78.scs",
-      "sha256": "86afa6b5fb2f87727496ad8466316cd319e9fb06758743b261a3f9907985d4bd",
-      "sizeBytes": 130309392,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-modeles-3.0.80.scs",
+      "sha256": "0f6ab6179be7bd836d1b2334632d2ed96f3f0586611a8802291c53021549b41f",
+      "sizeBytes": 130254437,
       "required": true,
       "loadOrder": 72
     },
     {
       "name": "Overdrive Québec — Remorques",
-      "version": "3.0.78",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-remorques.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-3.0.78.scs",
-      "sha256": "64d01eba5bc1f298e9f0178d76665412dce0886003c96fe7b57ed0ea0630a3b7",
-      "sizeBytes": 5405137,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-3.0.80.scs",
+      "sha256": "dec809e1718fd95e83c4e13f21ca57dd257161719ce08e1b50791e7a7215b2c2",
+      "sizeBytes": 5405206,
       "required": true,
       "loadOrder": 73
     },
     {
       "name": "Overdrive Québec — Économie",
-      "version": "3.0.79",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-economie.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-economie-3.0.79.scs",
-      "sha256": "b6789c779a2c0dd37f0ec92ffd47f1562d82b60dbc00e66d101c03f9323a638a",
-      "sizeBytes": 26697129,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-economie-3.0.80.scs",
+      "sha256": "f70483b83dfd73c7a4b7172d07a1e203facf795e3cb6857ed974b01bb615c9f2",
+      "sizeBytes": 26695382,
       "required": true,
       "loadOrder": 74
     },
     {
       "name": "Overdrive Québec — Physique",
-      "version": "3.0.77",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-physique.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-physique-3.0.77.scs",
-      "sha256": "fcc846c3ec54e4abf2c9dc61de2ec5a9d57db1308dca2708c7c74a4359d9b9a2",
-      "sizeBytes": 92192,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-physique-3.0.80.scs",
+      "sha256": "0d582ce86bdf776519b47ea1e45218923a4161a335fbc4e280abe5205408b539",
+      "sizeBytes": 91873,
       "required": true,
       "loadOrder": 75
     },
     {
       "name": "Overdrive Québec — Camions",
-      "version": "3.0.79",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-camions.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.79.scs",
-      "sha256": "cc4ce639276c1c31a559fdf0c91d75aa575d9fe4b0d8959d781a914fbe673851",
-      "sizeBytes": 684059985,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.80.scs",
+      "sha256": "6b4ece73a7074e5a86174d5546948c667063073e12eccf5e1683b0da8ac4d9f3",
+      "sizeBytes": 23721357,
       "required": true,
       "loadOrder": 76
     },
@@ -1428,50 +1488,280 @@
     },
     {
       "name": "Overdrive Québec — Hiver",
-      "version": "3.0.78",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-hiver.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.78.scs",
-      "sha256": "c3511b452f08215741537de82025e7ede82b618cfb234c8c2dc445e12b3710db",
-      "sizeBytes": 8259204903,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.80.scs",
+      "sha256": "037104387c45655c37fac58bd651909fbe17804b1241accdee4a8fa4a0954a8c",
+      "sizeBytes": 8259204876,
       "required": true,
       "loadOrder": 78
     },
     {
-      "name": "Overdrive Québec — Hiver × UGM",
-      "version": "3.0.78",
+      "name": "Overdrive Québec — Noël",
+      "version": "3.0.80",
       "source": "direct",
-      "fileName": "overdrive-hiver-ugm.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-ugm-3.0.78.scs",
-      "sha256": "65680085854b95580dc35a44db8036e67cd1e5495fae0285688c77f2c115d52a",
-      "sizeBytes": 355911,
-      "required": false,
-      "loadOrder": 79,
-      "installByDefault": true
+      "fileName": "overdrive-noel.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-noel-3.0.80.scs",
+      "sha256": "cebf7aeeb436d4d4d7625695996202724f9ccb3bd465ff1295f254efd8a75322",
+      "sizeBytes": 276286884,
+      "required": true,
+      "loadOrder": 79
+    },
+    {
+      "name": "Overdrive Québec — Peterbilt 389",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-389.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-389-3.0.80.scs",
+      "sha256": "0b1c18ecc5b4a688e38b0ae7913a99ae668fd305608546f9c0df832aab7adb98",
+      "sizeBytes": 110524546,
+      "required": true,
+      "loadOrder": 80
+    },
+    {
+      "name": "Overdrive Québec — Kenworth W900",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-w900.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-w900-3.0.80.scs",
+      "sha256": "ce18a9950792c9b9f331737360a444126a37f6567f2338e10ba909b897dc6d97",
+      "sizeBytes": 116797619,
+      "required": true,
+      "loadOrder": 81
+    },
+    {
+      "name": "Overdrive Québec — Dépanneuse",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-depanneuse.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-depanneuse-3.0.80.scs",
+      "sha256": "9aad9d0cbe75a252c64a54f191cbc054d3de7f4db7f7e06def5a80972620b801",
+      "sizeBytes": 68071930,
+      "required": true,
+      "loadOrder": 82
+    },
+    {
+      "name": "Overdrive Québec — Benne",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-benne.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-benne-3.0.80.scs",
+      "sha256": "048466ffb3a56e035f445849121d1939542015eb9b2737655abb075eae1161a7",
+      "sizeBytes": 18211231,
+      "required": true,
+      "loadOrder": 83
+    },
+    {
+      "name": "Overdrive Québec — International 9900i",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-9900i.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-9900i-3.0.80.scs",
+      "sha256": "3571d8dbea5a9fd551d916d60b57966dac6e832c16a9ddb043d28b12c359e322",
+      "sizeBytes": 61016652,
+      "required": true,
+      "loadOrder": 84
+    },
+    {
+      "name": "Overdrive Québec — Western Star 57X",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-57x.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-57x-3.0.80.scs",
+      "sha256": "53b90cee06a4e3466dcb67d470a205214db7b4481793101ce4905d71b9a1d565",
+      "sizeBytes": 43497072,
+      "required": true,
+      "loadOrder": 85
+    },
+    {
+      "name": "Overdrive Québec — Western Star 49X",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-49x.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-49x-3.0.80.scs",
+      "sha256": "8ce1aa09f54cb76b84dd91306bc4efc964dc1d3736cf2c58ffaa12d78098c8ce",
+      "sizeBytes": 49809563,
+      "required": true,
+      "loadOrder": 86
+    },
+    {
+      "name": "Overdrive Québec — Peterbilt 579",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-579.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-579-3.0.80.scs",
+      "sha256": "329fb99315bd7b7f626a2d8251bed310ea4b48b2e11158851178d9a2f4cdbdcb",
+      "sizeBytes": 19923752,
+      "required": true,
+      "loadOrder": 87
+    },
+    {
+      "name": "Overdrive Québec — Volvo VNL",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-vnl.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-vnl-3.0.80.scs",
+      "sha256": "dde8bf6310b72ffa7b05da903d723d7a9075534096f79f6cb47eb5824fb662e1",
+      "sizeBytes": 17384303,
+      "required": true,
+      "loadOrder": 88
+    },
+    {
+      "name": "Overdrive Québec — Freightliner Cascadia 2019",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-cascadia-2019.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-cascadia-2019-3.0.80.scs",
+      "sha256": "c51661ab5595930cdcb864ba0f13565c11d7432794ebc5604a4dede1d0b95447",
+      "sizeBytes": 16665189,
+      "required": true,
+      "loadOrder": 89
+    },
+    {
+      "name": "Overdrive Québec — Volvo VNL 2018",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-vnl-2018.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-vnl-2018-3.0.80.scs",
+      "sha256": "fde87f29465161b73878c69a397f36070682648bde3bfec675b5bde7ef320724",
+      "sizeBytes": 9454342,
+      "required": true,
+      "loadOrder": 90
+    },
+    {
+      "name": "Overdrive Québec — Kenworth T680",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-t680.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-t680-3.0.80.scs",
+      "sha256": "ce55cd534626218253134062993cf228698e108d3f62b3d163978de1d98e4645",
+      "sizeBytes": 7068007,
+      "required": true,
+      "loadOrder": 91
+    },
+    {
+      "name": "Overdrive Québec — Kenworth T680 2022",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-t680-2022.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-t680-2022-3.0.80.scs",
+      "sha256": "7731c82b99d958338abdaaa2a9952ce453f74d0c93c5113ffbe97f6361207a48",
+      "sizeBytes": 7009215,
+      "required": true,
+      "loadOrder": 92
+    },
+    {
+      "name": "Overdrive Québec — Freightliner Cascadia 2024",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-cascadia-2024.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-cascadia-2024-3.0.80.scs",
+      "sha256": "f612a35ab246fc602bdcab5f7a3b852f6f7ff5ce3f54590065b223a2743a0d51",
+      "sizeBytes": 6980221,
+      "required": true,
+      "loadOrder": 93
+    },
+    {
+      "name": "Overdrive Québec — International LoneStar",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-lonestar.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-lonestar-3.0.80.scs",
+      "sha256": "9e5cf67dacded6774a156dd70a58af8db2d45dcbcb8f14c6822f9b3c9f65e32f",
+      "sizeBytes": 6948898,
+      "required": true,
+      "loadOrder": 94
+    },
+    {
+      "name": "Overdrive Québec — International LT",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-lt.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-lt-3.0.80.scs",
+      "sha256": "d84ce2e39873083ed9afee15b0aa0298e8759b9778ed9d0c8a5b1a56136dd1e2",
+      "sizeBytes": 6953607,
+      "required": true,
+      "loadOrder": 95
+    },
+    {
+      "name": "Overdrive Québec — Western Star 5700XE",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-5700xe.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-5700xe-3.0.80.scs",
+      "sha256": "726bd90e8a8817e1f375f251c6eeab187190a9466a69c237ed2bdd0554d8cfa5",
+      "sizeBytes": 6895798,
+      "required": true,
+      "loadOrder": 96
+    },
+    {
+      "name": "Overdrive Québec — Mack Anthem",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-anthem.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-anthem-3.0.80.scs",
+      "sha256": "6e1ac3b6d13325aa8f0be2c2022a7f49f991d5154c86b71e627f63e1b62da71a",
+      "sizeBytes": 6362939,
+      "required": true,
+      "loadOrder": 97
+    },
+    {
+      "name": "Overdrive Québec — Mack Pinnacle",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-pinnacle.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-pinnacle-3.0.80.scs",
+      "sha256": "b7c3c0015203bfb526b32a0ced78e3c86f36b50db61ced592538a9b191a4df39",
+      "sizeBytes": 6346817,
+      "required": true,
+      "loadOrder": 98
+    },
+    {
+      "name": "Overdrive Québec — Volvo VNL 2025",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-vnl-2025.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-vnl-2025-3.0.80.scs",
+      "sha256": "55c04a4aa6bab631be873d4305e225ee8a2f29842f99cc95eaec616219f580df",
+      "sizeBytes": 5912717,
+      "required": true,
+      "loadOrder": 99
+    },
+    {
+      "name": "Overdrive Québec — Volvo VNR Electric",
+      "version": "3.0.80",
+      "source": "direct",
+      "fileName": "overdrive-camion-vnr-e.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camion-vnr-e-3.0.80.scs",
+      "sha256": "41cd118caab7e55a92edef558e216460ea28832b719c5d4e5fec5ade0a7c451e",
+      "sizeBytes": 4657778,
+      "required": true,
+      "loadOrder": 100
     },
     {
       "name": "Ultimate Graphics Mod ATS",
       "source": "workshop",
       "workshopId": "3491882019",
-      "required": false,
+      "required": true,
       "loadOrder": 60,
       "orderAgainst": [
         "overdrive-meteo.scs",
         "overdrive-hiver.scs"
       ],
       "orderRisk": "visual",
-      "orderNote": "il remplace l'hiver et le ciel d'Overdrive (routes, arbres, tempêtes, date du soleil) : mets-le tout en bas de la liste, sous tous les modules Overdrive"
+      "orderNote": "obligatoire : les ciels d'hiver d'Overdrive utilisent ses images ; mets-le tout en bas de la liste, sous tous les modules Overdrive (Météo et Hiver au-dessus)"
     }
   ],
   "optionalMods": [
     {
       "name": "Clé bêta",
-      "version": "3.0.78",
+      "version": "3.0.80",
       "source": "direct",
       "fileName": "overdrive-depanneuse-cle.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-depanneuse-cle-3.0.78.scs",
-      "sha256": "f52e46e610298dcb7a0fec5bfcd7d43328df6c3dc5c66933787d32adcaca82a4",
-      "sizeBytes": 92546,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-depanneuse-cle-3.0.80.scs",
+      "sha256": "b84a8e1d9102148783e86cb49fb6c9645db4d8dc40547594f4b573e0544494d1",
+      "sizeBytes": 92614,
       "required": false,
       "role": "beta_depanneuse"
     }
@@ -1508,6 +1798,11 @@
       "package": "overdrive-hiver-glace-essai",
       "name": "Overdrive Québec — Hiver : étangs et lacs gelés (ESSAI SOLO)",
       "kind": "test"
+    },
+    {
+      "package": "overdrive-hiver-ugm",
+      "name": "Overdrive Québec — Hiver × UGM",
+      "note": "ses ciels sont maintenant dans le module « Overdrive Québec — Hiver » (3.0.80) ; l'Ultimate Graphics Mod est obligatoire"
     }
   ],
   "retiredWorkshop": [
@@ -1671,145 +1966,165 @@
   },
   "deltas": [
     {
+      "fileName": "overdrive-communaute.scs",
+      "fromSha256": "6dc4495ce45b3d992ceb2c83ef19863c62414057b6f9fd3768a6fce25af39478",
+      "fromSizeBytes": 71849070,
+      "toSha256": "fac263122173daccfa8e0a7ca2cf10f1b1cfa302867ea138851c753fb63e1ebf",
+      "format": "odpatch1",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-communaute-3.0.80.scs.6dc4495ce45b3d99.odpatch",
+      "sha256": "1eab8655abec46a4704cdae78560369b0c875d2660d1b62935192fb04cd47957",
+      "sizeBytes": 14529
+    },
+    {
+      "fileName": "overdrive-base.scs",
+      "fromSha256": "65209437d4374cb8fa8f751ca8540033cd90787827f75263f5782b9bcb34a5f5",
+      "fromSizeBytes": 4737315,
+      "toSha256": "927fdc1b57735d9ddc9846891e34031140ab11d7f3bfdd5248aacce7a2e5a938",
+      "format": "odpatch1",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.80.scs.65209437d4374cb8.odpatch",
+      "sha256": "d4fde172c39278d5bf35e8f6bb941dee3acdae8bd33cab25ba8aec094d9c57a4",
+      "sizeBytes": 368762
+    },
+    {
       "fileName": "overdrive-base.scs",
       "fromSha256": "233ac1a8a2e81fe4ce026ff9edcd52054d6b13882aab5747bdc0eb9dcdfc03b9",
       "fromSizeBytes": 4737315,
-      "toSha256": "65209437d4374cb8fa8f751ca8540033cd90787827f75263f5782b9bcb34a5f5",
+      "toSha256": "927fdc1b57735d9ddc9846891e34031140ab11d7f3bfdd5248aacce7a2e5a938",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.79.scs.233ac1a8a2e81fe4.odpatch",
-      "sha256": "b68f4a894e0a25be8e4f095fc3b0ce10e6d8848bb43832e6a2462ad266a1d210",
-      "sizeBytes": 303949
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.80.scs.233ac1a8a2e81fe4.odpatch",
+      "sha256": "9ea430af6da615e3e58e4056f31c2a9a3a60ede0170666697e2497b587d59d56",
+      "sizeBytes": 368762
     },
     {
       "fileName": "overdrive-base.scs",
       "fromSha256": "ea50a4d10dbf478bf29b6b62eb9a65247ddc68612cf58afa35be91d15a949e9a",
       "fromSizeBytes": 4737315,
-      "toSha256": "65209437d4374cb8fa8f751ca8540033cd90787827f75263f5782b9bcb34a5f5",
+      "toSha256": "927fdc1b57735d9ddc9846891e34031140ab11d7f3bfdd5248aacce7a2e5a938",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.79.scs.ea50a4d10dbf478b.odpatch",
-      "sha256": "a6dfe1b5c0fb639d75c8caaed8651ff278bd5138dbf98ac9b821a288c1d0f6d2",
-      "sizeBytes": 303949
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.80.scs.ea50a4d10dbf478b.odpatch",
+      "sha256": "7e2dccdcd1ea40deb19d1f2d6333c7f23a969c0e69aff25a5c4ba510c70ff35e",
+      "sizeBytes": 368762
     },
     {
-      "fileName": "overdrive-base.scs",
-      "fromSha256": "192262572394a9e3fb2b97aaffbd1bf0c2a93b19879bea70be295faee7838f2f",
-      "fromSizeBytes": 4732833,
-      "toSha256": "65209437d4374cb8fa8f751ca8540033cd90787827f75263f5782b9bcb34a5f5",
+      "fileName": "overdrive-remorques-modeles.scs",
+      "fromSha256": "86afa6b5fb2f87727496ad8466316cd319e9fb06758743b261a3f9907985d4bd",
+      "fromSizeBytes": 130309392,
+      "toSha256": "0f6ab6179be7bd836d1b2334632d2ed96f3f0586611a8802291c53021549b41f",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.79.scs.192262572394a9e3.odpatch",
-      "sha256": "24ae5e84e3c67d337df95ceadcf8d864802ebb04e5acd3d71094c9bf6a9b72cb",
-      "sizeBytes": 308509
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-modeles-3.0.80.scs.86afa6b5fb2f8772.odpatch",
+      "sha256": "f80e4410fe9da6b3ce26a1a9940312b742f09309e880893614bf13a9e31bb5a8",
+      "sizeBytes": 23723
     },
     {
       "fileName": "overdrive-remorques-modeles.scs",
       "fromSha256": "f466dfd1f115911c0f666197de5a71e0ff35a9edc0cc2b8e5ade11e12b8620dd",
       "fromSizeBytes": 130064115,
-      "toSha256": "86afa6b5fb2f87727496ad8466316cd319e9fb06758743b261a3f9907985d4bd",
+      "toSha256": "0f6ab6179be7bd836d1b2334632d2ed96f3f0586611a8802291c53021549b41f",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-modeles-3.0.78.scs.f466dfd1f115911c.odpatch",
-      "sha256": "4222ac79ddc1a96b526d83d911389ddde24638df98ef7ac2d7c88084d75fd261",
-      "sizeBytes": 3011667
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-modeles-3.0.80.scs.f466dfd1f115911c.odpatch",
+      "sha256": "38cec61e902a9209cd5deb3f9690c6999a26ddf8622f37816b70c9048b46cadb",
+      "sizeBytes": 3011559
     },
     {
-      "fileName": "overdrive-remorques-modeles.scs",
-      "fromSha256": "3112976c6c7410358954a773812b5d05555251aa068056862ebb286f0b9b66bc",
-      "fromSizeBytes": 99446987,
-      "toSha256": "86afa6b5fb2f87727496ad8466316cd319e9fb06758743b261a3f9907985d4bd",
+      "fileName": "overdrive-remorques.scs",
+      "fromSha256": "64d01eba5bc1f298e9f0178d76665412dce0886003c96fe7b57ed0ea0630a3b7",
+      "fromSizeBytes": 5405137,
+      "toSha256": "dec809e1718fd95e83c4e13f21ca57dd257161719ce08e1b50791e7a7215b2c2",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-modeles-3.0.78.scs.3112976c6c741035.odpatch",
-      "sha256": "a14441e6c712ea72346760fc91e70be31b04f7538e530bc341fc6626c36afdd1",
-      "sizeBytes": 18140621
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-3.0.80.scs.64d01eba5bc1f298.odpatch",
+      "sha256": "ef459cb030298ee838652563b394dc0497de622fc74c50bb41b57757375d2a6f",
+      "sizeBytes": 44053
     },
     {
       "fileName": "overdrive-remorques.scs",
       "fromSha256": "bf1911dc3b7a7feb2cd8d66c50cb6af9f58bc47a14e68e46271ec92bf2e0cb35",
       "fromSizeBytes": 5404411,
-      "toSha256": "64d01eba5bc1f298e9f0178d76665412dce0886003c96fe7b57ed0ea0630a3b7",
+      "toSha256": "dec809e1718fd95e83c4e13f21ca57dd257161719ce08e1b50791e7a7215b2c2",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-3.0.78.scs.bf1911dc3b7a7feb.odpatch",
-      "sha256": "0fe2318f94b0037e4973729fa0923fd2011ef6c77c89331aa1e54b5c456ac242",
-      "sizeBytes": 44706
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-3.0.80.scs.bf1911dc3b7a7feb.odpatch",
+      "sha256": "d2658c886494f789f6edfd9bded3f9560c52f45a75cd16142576d64af6eec434",
+      "sizeBytes": 45773
     },
     {
-      "fileName": "overdrive-remorques.scs",
-      "fromSha256": "e66adedf2da58f0eebb40a9eb91cedf961059f8837d5c513ddbd459b4ff6ff0a",
-      "fromSizeBytes": 5356353,
-      "toSha256": "64d01eba5bc1f298e9f0178d76665412dce0886003c96fe7b57ed0ea0630a3b7",
+      "fileName": "overdrive-economie.scs",
+      "fromSha256": "b6789c779a2c0dd37f0ec92ffd47f1562d82b60dbc00e66d101c03f9323a638a",
+      "fromSizeBytes": 26697129,
+      "toSha256": "f70483b83dfd73c7a4b7172d07a1e203facf795e3cb6857ed974b01bb615c9f2",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-remorques-3.0.78.scs.e66adedf2da58f0e.odpatch",
-      "sha256": "14cf89aec9dee09a5c2db2aa359da7f9cb8519e37840ee9b68f96b3796305655",
-      "sizeBytes": 62018
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-economie-3.0.80.scs.b6789c779a2c0dd3.odpatch",
+      "sha256": "05fb9975777007967185e3222cc34aa85bede79b62a876b83f66870574c25b93",
+      "sizeBytes": 372233
     },
     {
       "fileName": "overdrive-economie.scs",
       "fromSha256": "44a781ef66f9a8712f69b7a6c14a303edacc85e4112c0eba95d1363f479686af",
       "fromSizeBytes": 26696825,
-      "toSha256": "b6789c779a2c0dd37f0ec92ffd47f1562d82b60dbc00e66d101c03f9323a638a",
+      "toSha256": "f70483b83dfd73c7a4b7172d07a1e203facf795e3cb6857ed974b01bb615c9f2",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-economie-3.0.79.scs.44a781ef66f9a871.odpatch",
-      "sha256": "af48be88cc81217dfa2b92925a66c80afb8674b9e8b905a8060b6929e511bf74",
-      "sizeBytes": 351974
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-economie-3.0.80.scs.44a781ef66f9a871.odpatch",
+      "sha256": "b22faf7dd719f216230dea357a92716cb966848cdfe89b6a28fa7bb847f6ba7c",
+      "sizeBytes": 373879
     },
     {
       "fileName": "overdrive-economie.scs",
       "fromSha256": "b81e88ee2e54c77fe859c4f23c8f4c4fa20c9812df320c0703dd2f4a797899d6",
       "fromSizeBytes": 26692999,
-      "toSha256": "b6789c779a2c0dd37f0ec92ffd47f1562d82b60dbc00e66d101c03f9323a638a",
+      "toSha256": "f70483b83dfd73c7a4b7172d07a1e203facf795e3cb6857ed974b01bb615c9f2",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-economie-3.0.79.scs.b81e88ee2e54c77f.odpatch",
-      "sha256": "ae789013e168b03861749e9b2a82b237771b6bd60c85de928e86182d1ae172c0",
-      "sizeBytes": 388871
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-economie-3.0.80.scs.b81e88ee2e54c77f.odpatch",
+      "sha256": "df7c09d1312ee69b5d00559ec069f65e228d040456401d27275254a329119ec8",
+      "sizeBytes": 411659
+    },
+    {
+      "fileName": "overdrive-camions.scs",
+      "fromSha256": "cc4ce639276c1c31a559fdf0c91d75aa575d9fe4b0d8959d781a914fbe673851",
+      "fromSizeBytes": 684059985,
+      "toSha256": "6b4ece73a7074e5a86174d5546948c667063073e12eccf5e1683b0da8ac4d9f3",
+      "format": "odpatch1",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.80.scs.cc4ce639276c1c31.odpatch",
+      "sha256": "af40733577c93c0c28ab621a22029a2d27e9c53cf079498d2f7f66537ba96381",
+      "sizeBytes": 33233
     },
     {
       "fileName": "overdrive-camions.scs",
       "fromSha256": "88b9a4473899b3de2cbe30cbaee9829fe70795c7d254278e610fcc3c88478c2b",
       "fromSizeBytes": 667480976,
-      "toSha256": "cc4ce639276c1c31a559fdf0c91d75aa575d9fe4b0d8959d781a914fbe673851",
+      "toSha256": "6b4ece73a7074e5a86174d5546948c667063073e12eccf5e1683b0da8ac4d9f3",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.79.scs.88b9a4473899b3de.odpatch",
-      "sha256": "391878d4d8917b91cbcb0e2391d7141dbaee003de24d710681e776656280b198",
-      "sizeBytes": 19801457
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.80.scs.88b9a4473899b3de.odpatch",
+      "sha256": "4f19a9e3dde8291f0dc7f80b4793a42fd4bd3e498ce2055e527992d8e2e134c3",
+      "sizeBytes": 33233
     },
     {
       "fileName": "overdrive-camions.scs",
       "fromSha256": "5d02e56610e0f7d61a4132a6111736ae01c1089780abaa154ffdcfa3f5850e32",
       "fromSizeBytes": 664665967,
-      "toSha256": "cc4ce639276c1c31a559fdf0c91d75aa575d9fe4b0d8959d781a914fbe673851",
+      "toSha256": "6b4ece73a7074e5a86174d5546948c667063073e12eccf5e1683b0da8ac4d9f3",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.79.scs.5d02e56610e0f7d6.odpatch",
-      "sha256": "889f595d3d3b7a994bfffd4d657a215e6b6b83e794583da3b4b76726c6daf974",
-      "sizeBytes": 31405033
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.80.scs.5d02e56610e0f7d6.odpatch",
+      "sha256": "10841565e0ec8602799f5c5a2384f2934d1550a4baa170907282a3f930afdfe9",
+      "sizeBytes": 33233
     },
     {
-      "fileName": "overdrive-camions.scs",
-      "fromSha256": "41d300677aea2118999c4e6af81bcdd2da82985920542db324ed341a184ee63c",
-      "fromSizeBytes": 638220445,
-      "toSha256": "cc4ce639276c1c31a559fdf0c91d75aa575d9fe4b0d8959d781a914fbe673851",
+      "fileName": "overdrive-hiver.scs",
+      "fromSha256": "c3511b452f08215741537de82025e7ede82b618cfb234c8c2dc445e12b3710db",
+      "fromSizeBytes": 8259204903,
+      "toSha256": "037104387c45655c37fac58bd651909fbe17804b1241accdee4a8fa4a0954a8c",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-camions-3.0.79.scs.41d300677aea2118.odpatch",
-      "sha256": "6548eac5c6acd76bbc06e1c1e48350fdf27b64c400ccc3b124af88e01497dfcb",
-      "sizeBytes": 133256382
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.80.scs.c3511b452f082157.odpatch",
+      "sha256": "6b83574b158890a9680566528f79fa5c9c74316caf980c1846f061bf9238587a",
+      "sizeBytes": 799295
     },
     {
       "fileName": "overdrive-hiver.scs",
       "fromSha256": "5d50051750b64dc9f7f6ccbb48624717b0aebb19bf058ddea9b245f6bed8fde0",
       "fromSizeBytes": 8175892566,
-      "toSha256": "c3511b452f08215741537de82025e7ede82b618cfb234c8c2dc445e12b3710db",
+      "toSha256": "037104387c45655c37fac58bd651909fbe17804b1241accdee4a8fa4a0954a8c",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.78.scs.5d50051750b64dc9.odpatch",
-      "sha256": "d612a8da4d244c3ce592e7dfc10860d9c7e34e7d8855ac0e1c14bc87e0072824",
-      "sizeBytes": 64592644
-    },
-    {
-      "fileName": "overdrive-hiver.scs",
-      "fromSha256": "31a575c11ed030f5ca52b8bad7e43731d089d7440ad6a2d33346f900189ed9f7",
-      "fromSizeBytes": 8042470156,
-      "toSha256": "c3511b452f08215741537de82025e7ede82b618cfb234c8c2dc445e12b3710db",
-      "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.78.scs.31a575c11ed030f5.odpatch",
-      "sha256": "fcbd1664c4a95143dedc70fa0904f80759a2f130dc0c14635ae5dcdd83ea4a3e",
-      "sizeBytes": 320434962
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.80.scs.5d50051750b64dc9.odpatch",
+      "sha256": "cbd6a72d41c23d97067e0f650c896e07de7786e9452579b2acb94b06bd725674",
+      "sizeBytes": 64596855
     }
   ],
-  "serial": 20261202224922
+  "serial": 20261207172454
 }

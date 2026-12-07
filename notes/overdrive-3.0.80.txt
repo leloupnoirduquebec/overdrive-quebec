@@ -1,0 +1,78 @@
+OVERDRIVE QUÉBEC 3.0.80 — NOTES DE MISE À JOUR
+
+Pour l'installer, jeu fermé : dans le lanceur, clique sur « Mise à jour disponible ». Seuls les modules qui changent sont téléchargés : environ 875 Mo si tu as la 3.0.79 (Noël environ 276 Mo au complet ; les 21 modules de camions au complet, environ 596 Mo ensemble ; Base, Camions, Communauté, Économie, Hiver, Physique, Remorques (modèles 3D), Remorques moins de 1 Mo chacun). Cette version va avec American Truck Simulator 1.62. Le lanceur passe à la version 0.9.28 et il faut l'installer avant les mods.
+
+En bref : chaque camion a maintenant son propre mod, les décorations de Noël arrivent dans les villes, et les ciels d'hiver de l'Ultimate Graphics Mod sont dans le module Hiver (le mod Ultimate Graphics devient obligatoire). Rien de tout ça n'est encore vu en jeu.
+
+AVANT DE METTRE À JOUR : cette version retire des pièces (voir « PIÈCES RETIRÉES » plus bas). Si ton camion en porte, vends-les ou change-les dans un garage AVANT la mise à jour.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAUTÉS
+━━━━━━━━━━━━━━━━━━━━
+- Noël : les décorations de Noël dans les villes. Des guirlandes de vraies ampoules colorées, allumées le soir, sur les auvents des stations-service, autour des vitrines des commerces, sur des maisons et sur les lampadaires de ville, et de petits sapins décorés devant des commerces. Aucune vraie source de lumière n'est ajoutée. Ce module est obligatoire, comme les autres, et il sera retiré après les fêtes.
+- Un mod par camion : le Peterbilt 389, le Kenworth W900, la dépanneuse, la benne et chaque camion du jeu ont leur propre module avec leurs pièces Overdrive. Mêmes pièces et mêmes noms qu'avant : tes camions sauvegardés les gardent.
+- Hiver : les ciels d'hiver (images du ciel et des nuages de l'Ultimate Graphics Mod) sont maintenant dans le module Hiver. Le mod facultatif « Hiver × UGM » disparaît. L'Ultimate Graphics Mod (Workshop) est obligatoire : le lanceur vérifie qu'il est installé et actif. Seule la clé du contenu exclusif reste facultative.
+- Gyrophares et lampes du kit du 389 : moins de vraies lumières pour le même rendu, ce qui aide contre les lumières qui clignotent quand plusieurs camions sont côte à côte.
+- Garage : le configurateur ne montre que les pièces qui vont sur la cabine et le châssis choisis.
+
+━━━━━━━━━━━━━━━━━━━━
+CORRECTIFS ET AJUSTEMENTS
+━━━━━━━━━━━━━━━━━━━━
+- Tableaux de bord et cadrans : chaque couleur n'apparaît plus qu'une fois dans le garage (les jumeaux « Chromé » sont retirés ; tous les tableaux gardent leurs bagues chromées).
+- Peterbilt 389 : chaque cabine montre seulement les châssis et les jupes qui lui vont. Pour l'Ultra, choisis ton châssis au garage ; un Ultra déjà acheté garde son ancien châssis jusqu'à un nouveau choix.
+- Remorque du tank : le dolly avant ne devrait plus bouger à vide.
+- Ménage : les vieilles versions de pièces qui traînaient dans nos mods sont retirées.
+
+━━━━━━━━━━━━━━━━━━━━
+PIÈCES RETIRÉES
+━━━━━━━━━━━━━━━━━━━━
+- Cette version retire ces pièces, pour que les mods ne grossissent pas pour du contenu qui n'est plus offert : les néons, la bande DEL de plaque et l'éclairage d'ambiance de la cabine, les anciens moteurs hors catalogue, les anciennes cheminées (plus de 8 po), les anciens tableaux de bord « Chromé », les anciennes pièces de la dépanneuse du W900 et ses racks 0.1.0, les anciennes pièces violettes (Mauve) du kit du W900, des pièces du 389 qui ne vont pas sur la cabine ou le châssis choisi, et les panneaux de cabine du 389.
+- Avant la mise à jour : vends la pièce ou change-la dans un garage.
+- Déjà à jour et le jeu se plaint d'une pièce manquante : le lanceur affiche les étapes à suivre (activer tous tes mods, console, commande g_remove_missing_accessories). Le lanceur ne touche jamais à ton profil.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Météo : le même qu'en 3.0.79, rien à télécharger.
+- La paie, les moteurs, les boîtes de vitesses, les trains et le trafic : les mêmes qu'en 3.0.79.
+- Tes sauvegardes se chargent comme avant.
+
+Bonne route!
+
+ENGLISH
+
+Install, game closed: in the launcher, click « Mise à jour disponible » (update available). Only the modules that change are downloaded: about 875 MB if you have 3.0.79 (Noël about 276 MB whole; the 21 truck modules whole, about 596 MB together; Base, Camions, Communauté, Économie, Hiver, Physique, Remorques (modèles 3D), Remorques under 1 MB each). This version goes with American Truck Simulator 1.62. The launcher moves to version 0.9.28 and must be installed before the mods.
+
+In short: every truck now has its own mod, Christmas decorations come to the towns, and the winter skies of the Ultimate Graphics Mod are inside the Winter module (the Ultimate Graphics Mod becomes required). None of this is seen in game yet.
+
+BEFORE UPDATING: this version withdraws parts (see « Withdrawn parts » below). If your truck carries any, sell or swap them in a garage BEFORE the update.
+
+New
+- Christmas: Christmas decorations in the towns. Strings of real coloured bulbs, lit in the evening, on gas-station canopies, around shop windows, on houses and on town street lamps, and small decorated fir trees in front of shops. No real light source is added. This module is required, like the others, and will be removed after the holidays.
+- One mod per truck: the Peterbilt 389, the Kenworth W900, the wrecker, the dump truck and every game truck have their own module with their Overdrive parts. Same parts and same names as before: your saved trucks keep them.
+- Winter: the winter skies (the Ultimate Graphics Mod's sky and cloud images) are now inside the Winter module. The optional « Hiver × UGM » mod goes away. The Ultimate Graphics Mod (Workshop) is required: the launcher checks that it is installed and active. Only the key for the exclusive content stays optional.
+- Light bars and the 389 kit lamps: fewer real lights for the same look, which helps against lights that blink when several trucks stand side by side.
+- Garage: the configurator shows only the parts that fit the chosen cab and chassis.
+
+Fixes and adjustments
+- Dashboards and gauges: each colour now appears only once in the garage (the « Chromé » twins are removed; every dashboard keeps its chrome rings).
+- Peterbilt 389: each cab shows only the chassis and skirts that fit it. For the Ultra, pick your chassis in the garage; an Ultra you already bought keeps its old chassis until you choose again.
+- Tank trailer: the front dolly should no longer move when empty.
+- Clean-up: the old part versions that lingered in our mods are removed.
+
+Withdrawn parts
+- This version withdraws these parts, so that the mods do not grow for content that is no longer offered: the neons, the plate LED strip and the cab ambient lighting, the old off-catalogue engines, the old stacks (over 8 in), the old « Chromé » dashboards, the old W900 wrecker parts and its 0.1.0 racks, the old W900 purple (Mauve) kit parts, 389 parts that do not fit the chosen cab or chassis, and the 389 cab panels.
+- Before updating: sell the part or swap it in a garage.
+- Already updated and the game complains about a missing part: the launcher shows the steps (turn on all your mods, console, the g_remove_missing_accessories command). The launcher never touches your profile.
+
+What does not change
+- Météo: the same as in 3.0.79, nothing to download.
+- Pay, engines, gearboxes, trains and traffic: the same as in 3.0.79.
+- Your saves load as before.
