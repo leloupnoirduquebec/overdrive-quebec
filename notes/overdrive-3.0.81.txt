@@ -1,0 +1,74 @@
+OVERDRIVE QUÉBEC 3.0.81 — NOTES DE MISE À JOUR
+
+Pour l'installer, jeu fermé : dans le lanceur, clique sur « Mise à jour disponible ». Seuls les modules qui changent sont téléchargés : environ 2 955 Mo si tu as la 3.0.80 (Hiver environ 2,5 Go en mise à jour partielle ; Noël environ 426 Mo au complet ; Base, Physique moins de 1 Mo chacun). Cette version va avec American Truck Simulator 1.62. Le lanceur passe à la version 0.9.29 et il faut l'installer avant les mods.
+
+En bref : l'hiver est refait sur les routes de terre et de gravier, sur les herbes, sur les toits, sur les palmiers et sur d'autres arbres. Les régions des DLC de cartes ont maintenant leur hiver et leur Noël comme le reste de la carte, et Noël décore bien plus de bâtiments. Rien de tout ça n'est encore vu en jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAUTÉS
+━━━━━━━━━━━━━━━━━━━━
+- Noël : bien plus de bâtiments décorés dans les villes. Les bords de toit et le haut des vitrines ont un cordon de vraies ampoules colorées, et chaque variante d'un bâtiment a ses décorations (avant, environ 1 bâtiment décoré sur 5 restait nu). Les hôtels, les motels, les garages, les banques, les appartements et les îlots de pompes des stations ont leur part. Aucune vraie source de lumière n'est ajoutée.
+- Noël et Hiver : les régions des DLC de cartes ont maintenant leur hiver et leur Noël comme le reste de la carte. Noël décore 50 bâtiments de plus dans ces régions, dont 5 dépôts et usines.
+- Hiver : les routes de terre et de gravier enneigées sont refaites. On voit du gravier gris mêlé de neige, avec des plaques de neige, au lieu d'une route de neige pâle.
+- Hiver : les herbes, les petites plantes et les détails du sol du jeu sont de retour, givrés. Même modèles et même quantité que dans le jeu de base, pour que l'hiver paraisse moins vide.
+- Hiver : le panneau d'avertissement de tempête de poussière du jeu dit maintenant « WATCH FOR BLOWING SNOW ».
+
+━━━━━━━━━━━━━━━━━━━━
+CORRECTIFS ET AJUSTEMENTS
+━━━━━━━━━━━━━━━━━━━━
+- Hiver, routes : les traces de roues sont un peu plus larges (comme de vrais camions), toutes les voies ont le même lustre, et le virage à droite n'apparaît plus de travers à côté de la trace droite.
+- Hiver, Nevada et Californie : les traces suivent maintenant les vraies traces des roues sur les voies. Avant, certaines passaient sur la ligne blanche ou sur la ligne jaune (l'écart au pire passe de 1,6 m à moins de 15 cm). Les routes qui n'avaient pas de traces, ou des traces sur l'accotement, en ont maintenant deux par voie.
+- Hiver, Nevada : le coin blanc plat qu'on voyait sur la US-93 est retiré. La grosse tache blanche en « V » devant la falaise ne paraît plus.
+- Hiver, Elko : la dalle de béton n'a plus de grosses taches grises rondes. Le chemin de terre brun du chantier a de la neige tapée au sol, et les murs de la fosse gardent l'image du jeu.
+- Hiver : les plaques brunes de boue craquelée près de Kayenta et ailleurs dans le Sud-Ouest sont corrigées (la couleur de loin est blanchie).
+- Hiver, plantes : les palmiers ne sont plus d'un vert vif avec la neige seulement au bout. Ils sont éteints et givrés sur toute la palme. Le sumac, les plantes de sous-bois de l'Oregon et d'autres herbes ne gardent plus de vert d'été. Les arbres et les sapins ont plus de neige, les pots de fleurs de rue sont enneigés, et les quenouilles, nénuphars et lentilles d'eau sont secs et givrés.
+- Hiver, toits : les toits des bâtiments de base qui n'étaient posés qu'une fois ou quelques fois ont maintenant leurs plaques de neige (941 modèles de bâtiments de plus). Le toit vert du péage d'Afton, au Kansas, est enneigé. Le toit du stationnement de la Louisiane aussi. Les toits de trois péages qui dessinent leurs propres voies sont aussi enneigés : l'I-90 en Illinois, Port Fourchon en Louisiane et le péage électronique du Kansas.
+- Hiver, toits des DLC de cartes : 1 771 bâtiments proches ont leur couche de neige sur le toit, comme ceux du jeu de base, et 34 cours d'entreprises aussi. Les péages, les carrefours et les raccords de ces régions ont leurs traces d'hiver.
+- Hiver, montagnes : les deux pics du Nouveau-Mexique ne sont plus verts. Ils sont en roche grise avec un peu de givre, et de la neige sur le dessus.
+- Noël : les lampadaires de ville ont leurs décorations, et le nombre de lumières du jeu ne change pas. Quatre sortes de lampadaires et de bâtiments gardent maintenant leurs décorations quand on les voit de loin (1 466 places de plus).
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Les camions, les pièces, les remorques, la paie, les moteurs, les boîtes de vitesses, les trains et le trafic : les mêmes qu'en 3.0.80, rien à télécharger.
+- Aucune pièce n'est retirée dans cette version.
+- Tes sauvegardes se chargent comme avant.
+
+Bonne route!
+
+ENGLISH
+
+Install, game closed: in the launcher, click « Mise à jour disponible » (update available). Only the modules that change are downloaded: about 2 955 MB if you have 3.0.80 (Hiver about 2.5 GB as a partial update; Noël about 426 MB whole; Base, Physique under 1 MB each). This version goes with American Truck Simulator 1.62. The launcher moves to version 0.9.29 and must be installed before the mods.
+
+In short: the winter is redone on dirt and gravel roads, on grass, on roofs, on palm trees and on other trees. The paid map DLC regions now get their winter and their Christmas like the rest of the map, and Christmas decorates many more buildings. None of this is seen in game yet.
+
+New
+- Christmas: many more decorated buildings in the towns. Roof edges and the tops of shop windows carry a string of real coloured bulbs, and every variant of a building has its decorations (before, about 1 decorated building in 5 stayed bare). Hotels, motels, garages, banks, apartments and the gas stations' pump islands get their share. No real light source is added.
+- Christmas and Winter: the map DLC regions now get their winter and their Christmas like the rest of the map. Christmas decorates 50 more buildings in those regions, including 5 depots and plants.
+- Winter: snowy dirt and gravel roads are redone. You see grey gravel mixed with snow, with patches of snow, instead of a pale snow road.
+- Winter: the game's grass, small plants and ground details are back, frosted. Same models and same amount as in the base game, so the winter looks less empty.
+- Winter: the game's dust-storm warning sign now reads « WATCH FOR BLOWING SNOW ».
+
+Fixes and adjustments
+- Winter, roads: wheel tracks are a little wider (like real trucks), every lane has the same sheen, and the right turn no longer appears crooked beside the straight track.
+- Winter, Nevada and California: the tracks now follow the real wheel paths on the lanes. Before, some ran over the white line or the yellow line (the worst gap goes from 1.6 m to under 15 cm). Roads that had no tracks, or tracks on the shoulder, now have two per lane.
+- Winter, Nevada: the flat white corner seen on US-93 is removed. The big white « V » patch in front of the cliff no longer shows.
+- Winter, Elko: the concrete slab no longer has big round grey patches. The brown dirt road of the work site has packed snow on the ground, and the walls of the pit keep the game's image.
+- Winter: the brown patches of cracked mud near Kayenta and elsewhere in the Southwest are fixed (the far colour is whitened).
+- Winter, plants: palm trees are no longer a bright green with snow only at the tip. They are muted and frosted over the whole frond. Sumac, Oregon undergrowth plants and other grasses no longer keep any summer green. Trees and firs carry more snow, street flower pots are snowy, and cattails, water lilies and duckweed are dry and frosted.
+- Winter, roofs: the roofs of base-game buildings that are placed only once or a few times now have their snow patches (941 more building models). The green toll roof at Afton, Kansas, is snowy. So is the roof of the Louisiana parking garage. The roofs of three tolls that draw their own lanes are snowy too: I-90 in Illinois, Port Fourchon in Louisiana and the Kansas electronic toll.
+- Winter, map DLC roofs: 1,771 nearby buildings have their snow layer on the roof, like the base game's, and so do 34 company yards. The tolls, junctions and joins of those regions have their winter tracks.
+- Winter, mountains: the two New Mexico peaks are no longer green. They are grey rock with a little frost, and snow on top.
+- Christmas: the town street lamps have their decorations, and the game's light count does not change. Four kinds of lamps and buildings now keep their decorations when seen from far away (1,466 more places).
+
+What does not change
+- Trucks, parts, trailers, pay, engines, gearboxes, trains and traffic: the same as in 3.0.80, nothing to download.
+- No part is withdrawn in this version.
+- Your saves load as before.

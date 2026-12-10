@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.28",
+  "version": "0.9.29",
   "minimumSupportedVersion": "0.9.28",
   "mandatory": false,
-  "notes": "Une seule acceptation des conditions d'utilisation, obligatoire : sans elle, pas d'accès au serveur ni aux mods. Une case pour afficher ton nom dans les classements ; décochée, tu apparais comme « Joueur inconnu » avec tes chiffres seulement.",
-  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.28.exe",
-  "sizeBytes": 86829527,
-  "sha256": "c145602b08fd260ebd36cde9ea12fc25694c06e851f0ae495eaf5690d736cb99",
-  "published": "2026-12-07"
+  "notes": "Nouveau réglage « Intensité du freinage » dans les niveaux de conduite : Arcade 1,0, Normal 1,0, Semi-réaliste 0,9, Réaliste 0,8. Le lanceur l'écrit seulement quand tu cliques Appliquer ; un profil sans cette ligne reste au réglage du jeu (1,0).",
+  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.29.exe",
+  "sizeBytes": 86838814,
+  "sha256": "d8585adc4c4fd03c642722085fcb355a80f5bb627ee0757a06d3045d810538c1",
+  "published": "2026-12-10"
 }
