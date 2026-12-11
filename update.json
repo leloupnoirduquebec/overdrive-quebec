@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.29",
+  "version": "0.9.30",
   "minimumSupportedVersion": "0.9.28",
   "mandatory": false,
-  "notes": "Nouveau réglage « Intensité du freinage » dans les niveaux de conduite : Arcade 1,0, Normal 1,0, Semi-réaliste 0,9, Réaliste 0,8. Le lanceur l'écrit seulement quand tu cliques Appliquer ; un profil sans cette ligne reste au réglage du jeu (1,0).",
-  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.29.exe",
-  "sizeBytes": 86838814,
-  "sha256": "d8585adc4c4fd03c642722085fcb355a80f5bb627ee0757a06d3045d810538c1",
-  "published": "2026-12-10"
+  "notes": "La ronde de sécurité ne montre plus en rouge un vieux constat. Si la dernière lecture du jeu est plus vieille que tes dernières mises à jour des mods, la ligne « Ordre des mods » affiche « Ancien constat du (date), avant ta dernière mise à jour des mods — relance le jeu pour vérifier », sans bouton et sans rouge.",
+  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.30.exe",
+  "sizeBytes": 86840835,
+  "sha256": "860f42ad978a935ef8d2d27781ef87b77611240997f3a550163b9439008bc255",
+  "published": "2026-12-11"
 }

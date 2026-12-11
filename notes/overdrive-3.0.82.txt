@@ -1,0 +1,74 @@
+OVERDRIVE QUÉBEC 3.0.82 — NOTES DE MISE À JOUR
+
+Pour l'installer, jeu fermé : dans le lanceur, clique sur « Mise à jour disponible ». Seuls les modules qui changent sont téléchargés : environ 1001 Mo si tu as la 3.0.81 (Hiver environ 557 Mo en mise à jour partielle ; Noël environ 443 Mo au complet ; Économie, Base, Camions et les camions : moins de 1 Mo chacun). Cette version va avec American Truck Simulator 1.62. Le lanceur passe à la version 0.9.30 et il faut l'installer avant les mods.
+
+En bref : les chaînes d'hiver donnent enfin leur adhérence de plus. Noël décore bien plus : façades, concessionnaires, stations-service, lampadaires et entrées de ville. En hiver, les camions reflètent un décor d'hiver, les traces de roues se raccordent mieux aux carrefours et les prix des conteneurs sont corrigés. Rien de tout ça n'est encore vu en jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAUTÉS
+━━━━━━━━━━━━━━━━━━━━
+- Noël, façades : la plupart des sections de façade ont leur couronne ou leur nœud, posés sur le mur et jamais au milieu d'une vitre. Une guirlande de lumières court sur le haut de la façade, et l'entrée garde sa guirlande de sapin.
+- Noël, concessionnaires : des couronnes allumées sur les portes et au-dessus des grandes vitrines.
+- Noël, stations-service : une guirlande allumée monte en spirale autour des colonnes de la marquise, avec un sapin illuminé près de la porte. Rien n'est posé au-dessus des voies des pompes.
+- Noël, entrées de ville : les panneaux « Bienvenue » ont une guirlande sur le haut, deux nœuds rouges et des mini-lumières.
+- Hiver : la peinture et le chrome des camions reflètent maintenant un décor d'hiver (ciel gris, neige, sapins enneigés) au lieu d'un décor d'été. Ça marche sur toutes les cartes graphiques, sans perte de fps.
+- Hiver : quand le soleil perce, la neige renvoie un peu plus de lumière dans l'ombre, sans sortir des limites du jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+CORRECTIFS ET AJUSTEMENTS
+━━━━━━━━━━━━━━━━━━━━
+- Chaînes : en hiver, les pneus à chaînes avaient la même adhérence qu'un pneu normal. Ils ont maintenant 10 % d'adhérence de plus, comme prévu.
+- Paie : les conteneurs et le générateur électrique payaient beaucoup trop (environ 322 000 $ pour un générateur). Le générateur est maintenant payé comme un chargement normal : environ 176 000 $ pour la même offre en double.
+- Noël, lampadaires : les ampoules, la boucle et la couronne sont collées au poteau. Avant, les ampoules flottaient à 25 cm du poteau.
+- Hiver, routes : les traces de roues ont la même largeur sur la route et dans les carrefours, et elles sont au même endroit des deux côtés du raccord. Le petit saut au raccord est parti.
+- Hiver, routes (Nevada d'abord, et partout où les mêmes modèles servent) : aux carrefours, le sol sous les roues est gris comme la voie au lieu de blanc. Quand une voie finit, les traces ne se croisent plus en X : elles s'effacent doucement. Les fourches reçoivent nos traces le long des vraies voies, et le motif qui revenait tous les 15 m sur l'autoroute est adouci.
+- Hiver, pare-brise : plus de neige sur le pare-brise, et les gouttes de neige fondante glissent comme la pluie du jeu.
+- Hiver, Oregon : les 2 erreurs de terrain sur la côte (entre l'océan et l'herbe) sont corrigées.
+- Lanceur : la vérification de sécurité n'affiche plus en rouge un vieux résultat d'une version précédente.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Météo, Physique, Communauté et les remorques : les mêmes qu'en 3.0.81, rien à télécharger.
+- Aucune pièce n'est retirée dans cette version.
+- Tes sauvegardes se chargent comme avant.
+
+Bonne route!
+
+ENGLISH
+
+Install, game closed: in the launcher, click « Mise à jour disponible » (update available). Only the modules that change are downloaded: about 1001 MB if you have 3.0.81 (Hiver about 557 MB as a partial update; Noël about 443 MB whole; Économie, Base, Camions and the trucks under 1 MB each). This version goes with American Truck Simulator 1.62. The launcher moves to version 0.9.30 and must be installed before the mods.
+
+In short: winter chains finally give their extra grip. Christmas decorates much more: shop fronts, dealers, gas stations, street lamps and town entries. In winter, trucks reflect a winter scene, wheel tracks join junctions better and container pay is fixed. None of this is seen in game yet.
+
+New
+- Christmas, shop fronts: most bays of a front have their wreath or bow, placed on the wall and never in the middle of a window. A string of lights runs along the top of the front, and the entrance keeps its fir garland.
+- Christmas, dealers: lit wreaths on the doors and above the big showroom windows.
+- Christmas, gas stations: a lit garland spirals around the canopy columns, with a lit fir by the door. Nothing is placed over the pump lanes.
+- Christmas, town entries: « Welcome » signs have a garland on top, two red bows and mini lights.
+- Winter: truck paint and chrome now reflect a winter scene (grey sky, snow, snowy firs) instead of a summer one. It works on every graphics card, with no fps cost.
+- Winter: when the sun breaks through, the snow bounces a little more light into the shade, within the game's limits.
+
+Fixes and adjustments
+- Chains: in winter, chained tyres had the same grip as a bare tyre. They now have 10 % more grip, as intended.
+- Pay: containers and the electric generator paid far too much (about $322,000 for a generator). The generator now pays like a normal load: about $176,000 for the same double offer.
+- Christmas, street lamps: the bulbs, bow and wreath sit on the pole. Before, the bulbs floated 25 cm off the pole.
+- Winter, roads: wheel tracks have the same width on the road and in junctions, and they sit at the same place on both sides of the join. The small step at the join is gone.
+- Winter, roads (Nevada first, and everywhere the same models are used): at junctions, the ground under the wheels is grey like the lane instead of white. When a lane ends, the tracks no longer cross in an X: they fade out softly. Forks get our tracks along the real lanes, and the pattern that repeated every 15 m on the highway is softened.
+- Winter, windshield: more snow on the windshield, and the slush drops slide like the game's rain.
+- Winter, Oregon: the 2 terrain errors on the coast (between the ocean and the grass) are fixed.
+- Launcher: the security check no longer shows an old result from a previous version in red.
+
+Unchanged
+- Weather, Physics, Community and the trailers: the same as in 3.0.81, nothing to download.
+- No part is removed in this version.
+- Your saves load as before.
+
+Have a good drive!
