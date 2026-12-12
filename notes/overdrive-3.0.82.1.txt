@@ -1,0 +1,48 @@
+OVERDRIVE QUÉBEC 3.0.82.1 — NOTES DE MISE À JOUR
+
+Pour l'installer, jeu fermé : dans le lanceur, clique sur « Mise à jour disponible ». Seul le module Hiver change : environ 2 Mo si tu as la 3.0.82, environ 559 Mo si tu as la 3.0.81 (mise à jour partielle). Si tu as une version plus vieille, le lanceur télécharge le module Hiver au complet (environ 9 369 Mo). Le lanceur reste à la version 0.9.30. Cette version va avec American Truck Simulator 1.62.
+
+En bref : un plantage du jeu dans un secteur de la carte, avec le mod Hiver, est corrigé. Le mod Noël est retiré pour cette année. Rien de tout ça n'est encore vu en jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+CORRECTIFS ET AJUSTEMENTS
+━━━━━━━━━━━━━━━━━━━━
+- Hiver, plantage : le jeu pouvait planter dans un secteur de la carte des États-Unis avec le mod Hiver (la cause : 238 noms de terrain brouillés et des lectures trop grosses dans un seul fichier de secteur). Ce fichier est refait comme celui du jeu. Les 2 136 autres secteurs ne changent pas.
+- Noël : le mod Noël est retiré du jeu de mods pour cette année. Si le fichier overdrive-noel.scs est encore dans ton dossier de mods, le lanceur le signale (« Vieilles copies d'Overdrive dans le dossier mod ») : clique sur « Mettre de côté », jeu fermé. Rien n'est effacé. Il reviendra l'an prochain, plus complet.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Tous les autres modules (Météo, Physique, Économie, Communauté, Camions, les camions et les remorques) : les mêmes qu'en 3.0.82, rien à télécharger.
+- Aucune pièce de camion ni de remorque n'est retirée.
+- Tes sauvegardes se chargent comme avant.
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+Bonne route!
+
+ENGLISH
+
+Install, game closed: in the launcher, click « Mise à jour disponible » (update available). Only the Hiver (winter) module changes: about 2 MB if you have 3.0.82, about 559 MB if you have 3.0.81 (partial update). With an older version, the launcher downloads the whole Hiver module (about 9,369 MB). The launcher stays at version 0.9.30. This version goes with American Truck Simulator 1.62.
+
+In short: a game crash in one map sector, with the winter mod, is fixed. The Christmas mod is withdrawn for this year. None of this is seen in game yet.
+
+Fixes and adjustments
+- Winter, crash: the game could crash in one sector of the US map with the winter mod (the cause: 238 scrambled terrain names and oversized reads in a single sector file). That file is rebuilt like the game's own. The other 2,136 sectors do not change.
+- Christmas: the Christmas mod is withdrawn from the mod set for this year. If the file overdrive-noel.scs is still in your mod folder, the launcher points it out (« Vieilles copies d'Overdrive dans le dossier mod »): click « Mettre de côté » (set aside), game closed. Nothing is deleted. It comes back next year, more complete.
+
+Unchanged
+- Every other module (Weather, Physics, Economy, Community, Trucks, the trucks and the trailers): the same as in 3.0.82, nothing to download.
+- No truck or trailer part is removed.
+- Your saves load as before.
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
+
+Have a good drive!

@@ -53,6 +53,17 @@
   },
   "news": [
     {
+      "date": "2026-12-12",
+      "title": "Overdrive Québec 3.0.82.1 : un plantage du jeu avec le mod Hiver est corrigé et le mod Noël est retiré pour cette année",
+      "text": "Rien n'est encore vu en jeu : tout ce qui suit devrait marcher comme décrit. Correctifs : le jeu pouvait planter dans un secteur de la carte des États-Unis avec le mod Hiver ; le fichier de ce secteur est refait comme celui du jeu, et les autres secteurs ne changent pas. Le mod Noël est retiré pour cette année : il reviendra l'an prochain, plus complet. Si overdrive-noel.scs est encore dans ton dossier de mods, le lanceur te le signale : clique sur « Mettre de côté », jeu fermé. Rien n'est effacé. Tous les autres modules restent les mêmes qu'en 3.0.82, et aucune pièce de camion ni de remorque n'est retirée. Les détails sont dans les notes complètes. Tes sauvegardes se chargent comme avant. Téléchargement : seul le module Hiver change, environ 2 Mo si tu as la 3.0.82 et environ 559 Mo si tu as la 3.0.81. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
+      "popup": false,
+      "notes": {
+        "file": "notes/overdrive-3.0.82.1.txt",
+        "sha256": "816afbf59a655e6e2977de65a63a2f65142511aeeac224a1b5aa7387bcd81b9c",
+        "sizeBytes": 3982
+      }
+    },
+    {
       "date": "2026-12-11",
       "title": "Overdrive Québec 3.0.82 : plus de Noël dans les villes, un hiver qui se reflète sur les camions et des chaînes qui agrippent",
       "text": "Rien n'est encore vu en jeu : tout ce qui suit devrait marcher comme décrit. Nouveautés : Noël décore bien plus (façades, concessionnaires, stations-service, lampadaires, entrées de ville) et, en hiver, la peinture et le chrome des camions reflètent un décor d'hiver. Correctifs : les pneus à chaînes ont maintenant 10 % d'adhérence de plus en hiver, la paie des conteneurs et du générateur électrique est corrigée, les traces de roues se raccordent mieux aux carrefours, le pare-brise reçoit davantage de neige et deux erreurs de terrain de la côte de l'Oregon sont corrigées. Aucune pièce n'est retirée. Les détails sont dans les notes complètes. Tes sauvegardes se chargent comme avant. Téléchargement : environ 1001 Mo si tu as la 3.0.81. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
@@ -1532,25 +1543,14 @@
     },
     {
       "name": "Overdrive Québec — Hiver",
-      "version": "3.0.82",
+      "version": "3.0.82.1",
       "source": "direct",
       "fileName": "overdrive-hiver.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.82.scs",
-      "sha256": "8ca20c791f2f7ab346c850bf68052b89c03f2205b7a6f202f55751ddfc61591c",
-      "sizeBytes": 9368621218,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.82.1.scs",
+      "sha256": "94c569b861edc540154a7e1cbd3e050aba80cb2fb10c7e992b714cc0e6d861b7",
+      "sizeBytes": 9368621225,
       "required": true,
       "loadOrder": 78
-    },
-    {
-      "name": "Overdrive Québec — Noël",
-      "version": "3.0.82",
-      "source": "direct",
-      "fileName": "overdrive-noel.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-noel-3.0.82.scs",
-      "sha256": "a41e7fc8a7709b976a63b800d02c4cf9911c779f69e3ade9361387c75cc64996",
-      "sizeBytes": 443129772,
-      "required": true,
-      "loadOrder": 79
     },
     {
       "name": "Overdrive Québec — Peterbilt 389",
@@ -1847,6 +1847,11 @@
       "package": "overdrive-hiver-ugm",
       "name": "Overdrive Québec — Hiver × UGM",
       "note": "ses ciels sont maintenant dans le module « Overdrive Québec — Hiver » (3.0.80) ; l'Ultimate Graphics Mod est obligatoire"
+    },
+    {
+      "package": "overdrive-noel",
+      "name": "Overdrive Québec — Noël",
+      "note": "le mod Noël est retiré pour cette année : il reviendra l'an prochain, plus complet"
     }
   ],
   "retiredWorkshop": [
@@ -2061,23 +2066,23 @@
     },
     {
       "fileName": "overdrive-hiver.scs",
-      "fromSha256": "2338e2938d80592652d288cc8f20e817ad3b208f7de2ab3d1b5f4843b8da3a39",
-      "fromSizeBytes": 9359405723,
-      "toSha256": "8ca20c791f2f7ab346c850bf68052b89c03f2205b7a6f202f55751ddfc61591c",
+      "fromSha256": "8ca20c791f2f7ab346c850bf68052b89c03f2205b7a6f202f55751ddfc61591c",
+      "fromSizeBytes": 9368621218,
+      "toSha256": "94c569b861edc540154a7e1cbd3e050aba80cb2fb10c7e992b714cc0e6d861b7",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.82.scs.2338e2938d805926.odpatch",
-      "sha256": "d07ce51d696936dc5fcec3b2961e084f12e50848eff002a9a275f91328ec9aef",
-      "sizeBytes": 557337545
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.82.1.scs.8ca20c791f2f7ab3.odpatch",
+      "sha256": "d6863d57491afc6c40acaa4a315ab6e546de0121d01231b265c54b03089cb35b",
+      "sizeBytes": 2159892
     },
     {
       "fileName": "overdrive-hiver.scs",
-      "fromSha256": "037104387c45655c37fac58bd651909fbe17804b1241accdee4a8fa4a0954a8c",
-      "fromSizeBytes": 8259204876,
-      "toSha256": "8ca20c791f2f7ab346c850bf68052b89c03f2205b7a6f202f55751ddfc61591c",
+      "fromSha256": "2338e2938d80592652d288cc8f20e817ad3b208f7de2ab3d1b5f4843b8da3a39",
+      "fromSizeBytes": 9359405723,
+      "toSha256": "94c569b861edc540154a7e1cbd3e050aba80cb2fb10c7e992b714cc0e6d861b7",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.82.scs.037104387c45655c.odpatch",
-      "sha256": "909b7ee8f1b0e7eeda1106bd4c3f12f4abd5c80f6b9940bdaaa47c1b7b004823",
-      "sizeBytes": 2568003282
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.82.1.scs.2338e2938d805926.odpatch",
+      "sha256": "f7f6f7b00c0a996b0b56263219fff078c708d4e7f349e24606ddf775b1d0cdc2",
+      "sizeBytes": 558801935
     },
     {
       "fileName": "overdrive-camion-389.scs",
@@ -2290,5 +2295,5 @@
       "sizeBytes": 9296
     }
   ],
-  "serial": 20261211214702
+  "serial": 20261212214434
 }
