@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.30",
+  "version": "0.9.31",
   "minimumSupportedVersion": "0.9.28",
   "mandatory": false,
-  "notes": "La ronde de sécurité ne montre plus en rouge un vieux constat. Si la dernière lecture du jeu est plus vieille que tes dernières mises à jour des mods, la ligne « Ordre des mods » affiche « Ancien constat du (date), avant ta dernière mise à jour des mods — relance le jeu pour vérifier », sans bouton et sans rouge.",
-  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.30.exe",
-  "sizeBytes": 86840835,
-  "sha256": "860f42ad978a935ef8d2d27781ef87b77611240997f3a550163b9439008bc255",
-  "published": "2026-12-11"
+  "notes": "Nouveau : une carte « Soutenir le serveur » sur l'accueil, quand le programme de soutien est ouvert. Elle ouvre une fenêtre qui explique les trois paliers (10 $ pour 30 jours, 18 $ pour 60 jours, 25 $ pour 90 jours), te donne le code de ta demande et reste ouverte pendant ton virement Interac.",
+  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.31.exe",
+  "sizeBytes": 87164947,
+  "sha256": "b921e4e661348bdfdb91f92ed5a5ea81a7dc48fd2f9bdd7a97b3c7240bf63fa6",
+  "published": "2026-12-13"
 }

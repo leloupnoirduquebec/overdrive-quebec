@@ -1,0 +1,80 @@
+OVERDRIVE QUÉBEC 3.0.83 — NOTES DE MISE À JOUR
+
+Pour l'installer, jeu fermé : dans le lanceur, clique sur « Mise à jour disponible ». Seuls les modules qui changent sont téléchargés, et le plus souvent par morceaux : environ 94 Mo si tu as la 3.0.82.1 (le nouveau module Soutien, 91 Mo au complet ; l'Hiver, 1,4 Mo en mise à jour partielle ; les autres modules, moins de 1 Mo chacun), environ 95 Mo avec la 3.0.82 et environ 652 Mo avec la 3.0.81 (l'Hiver, 560 Mo en mise à jour partielle). Avec une version plus vieille, compte davantage : l'Hiver pèse 9,4 Go au complet. Cette version va avec American Truck Simulator 1.62. Le lanceur passe à la version 0.9.31 et il faut l'installer avant les mods.
+
+En bref : le programme de soutien ouvre (le serveur reste gratuit), de nouveaux pneus forestiers et de nouveaux styles de chaînes arrivent pour les supporteurs, le siège descend plus bas dans quatre camions, le train triple à benne paie comme les doubles, la charge maximale des remorques à tridem suit la loi du Québec pour leur écartement d'essieux, et la neige colle moins sur le pare-brise. Rien de tout ça n'est encore vu en jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAUTÉS
+━━━━━━━━━━━━━━━━━━━━
+- Programme de soutien : il ouvre avec cette version. Le serveur reste gratuit. Le contenu que l'équipe crée de neuf devient le contenu Supporteur. Trois paliers, par virement Interac, sans renouvellement automatique : 10 $ pour 30 jours, 18 $ pour 60 jours ou 25 $ pour 90 jours. Si tu as déjà une clé, les jours s'additionnent.
+- Programme de soutien, le montant doit être exact : si le virement n'est pas exactement le montant du palier choisi, il est refusé, aucun jour n'est ajouté et le virement te revient.
+- Programme de soutien, comment faire : 1) dans le lanceur, carte « Soutenir le serveur », choisis ton palier. 2) La fenêtre reste ouverte et te montre ton code, le montant exact et la réponse secrète. 3) Dans l'appli de ta banque, envoie le virement Interac à l'adresse montrée dans le lanceur, avec le montant exact. Mets ton code et ton pseudo (Steam ou Discord) dans le message, et utilise la question de sécurité avec la réponse montrée. 4) Clique sur « J'ai envoyé mon virement » : ta demande passe en attente de validation. 5) Le virement est vérifié chaque soir, entre 17 h et 18 h. Ensuite tu reçois le rôle Supporteur sur le Discord et la clé Supporteur dans le lanceur (« Mods facultatifs »).
+- Programme de soutien, ce que la clé donne : les offres du contenu Supporteur (concessionnaire et emplois). Sans clé, ou quand elle finit, tu gardes tes véhicules et tu vois ce contenu en convoi, mais tu n'as plus ses offres. Un abonnement Twitch est un soutien volontaire : il ne donne pas la clé. Le serveur, l'Hiver, les sons de moteur, les pièces des camions du jeu et les remorques du jeu améliorées restent gratuits.
+- Contenu Supporteur, pneus : de nouveaux pneus forestiers pour les camions et de nouveaux styles de chaînes. Ils viennent avec le module Soutien et demandent la clé.
+- Contenu Supporteur déjà là : la dépanneuse, le fardier et son char passent aussi à la clé Supporteur.
+
+━━━━━━━━━━━━━━━━━━━━
+CORRECTIFS ET AJUSTEMENTS
+━━━━━━━━━━━━━━━━━━━━
+- Paie : le train triple à benne à déchargement latéral (30+30+30) payait environ 225 à 250 $ du mille. Il paie maintenant comme les doubles de 53 pi : environ 163 $ du mille dans les offres. Les autres remorques ne changent pas. Si tu avais déjà accepté un travail avec ce train avant la mise à jour, on n'a pas encore vérifié en jeu ce qui lui arrive.
+- Charge maximale : chaque remorque à tridem suit maintenant la limite légale du Québec pour l'écartement de ses essieux (21 000, 24 000 ou 26 000 kg), au lieu de 23 000 kg pour tous. 151 remorques sur 606 changent : 75 gagnent 1 000 kg, 66 perdent 2 000 kg et 10 doubles perdent 4 000 kg. Les remorques à quatre essieux gardent 34 000 kg. Aucune remorque n'est retirée ni cachée.
+- Paie : la paie suit la vraie charge de la remorque. Avec les nouvelles charges, 24 chargements paient de 3,1 % à 8,6 % de plus.
+- Trajets longs : le bétail (bovins, porcs, moutons), les pierres, la terre, le gravier et les rouleaux de géotextile ne sont plus limités à 249 ou 373 milles. Comme les autres chargements, seule ta compétence Longue distance limite la distance.
+- Siège (F4) : le siège descend plus bas dans 4 camions : Kenworth T680 2022, Kenworth W900, Volvo VNL 2025 et Western Star 5700XE (13 cm de course vers le bas au lieu de 10 cm). Le Peterbilt 579 passe à 11 cm. Les 12 autres camions restent à 10 cm : plus bas, le tableau de bord serait coupé à l'écran.
+- Chaînes : en hiver, les chaînes gratuites des camions adhèrent un peu mieux (environ 9 % de plus), pour qu'elles tiennent mieux la route que n'importe quel pneu nu.
+- Hiver, pare-brise : la neige colle moins longtemps, les gouttes filent plus vers les côtés de chaque vitre, et jusqu'à 8 flocons et 8 gouttes sont visibles en même temps (avant : 5).
+- Camions : le Volvo VNL 2018 et le Volvo VNR Electric ont maintenant leur propre réglage de siège. Les réglages ne changent pas pour toi : ils gardent ceux du moteur du jeu.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Météo, Physique et Communauté : les mêmes qu'en 3.0.82.1, rien à télécharger.
+- Le mod Noël reste retiré pour cette année. Il revient l'an prochain, plus complet.
+- Aucune pièce n'est retirée dans cette version.
+- Tes sauvegardes se chargent comme avant.
+
+Bonne route!
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+ENGLISH
+
+Install, game closed: in the launcher, click « Mise à jour disponible » (update available). Only the modules that change are downloaded, mostly in parts: about 94 MB if you have 3.0.82.1 (the new Support module, 91 MB whole; Winter, 1.4 MB as a partial update; the other modules, under 1 MB each), about 95 MB with 3.0.82 and about 652 MB with 3.0.81 (Winter, 560 MB as a partial update). With an older version, expect more: Winter alone weighs 9.4 GB whole. This version goes with American Truck Simulator 1.62. The launcher moves to version 0.9.31 and must be installed before the mods.
+
+In short: the support program opens (the server stays free), new forest tyres and new chain styles arrive for supporters, the seat goes lower in four trucks, the triple side-dump train pays like the doubles, the maximum load of tridem trailers follows Québec law for their axle spacing, and snow sticks less on the windshield. None of this is seen in game yet.
+
+New
+- Support program: it opens with this version. The server stays free. The content the team creates new becomes Supporter content. Three tiers, by Interac e-Transfer, with no automatic renewal: $10 for 30 days, $18 for 60 days or $25 for 90 days. If you already have a key, the days add up.
+- Support program, the amount must be exact: if the transfer is not exactly the amount of the tier you chose, it is refused, no day is added and the transfer comes back to you.
+- Support program, how to: 1) in the launcher, on the « Soutenir le serveur » card, choose your tier. 2) The window stays open and shows your code, the exact amount and the secret answer. 3) In your bank app, send the Interac transfer to the address shown in the launcher, with the exact amount. Put your code and your name (Steam or Discord) in the message, and use the security question with the answer shown. 4) Click « J'ai envoyé mon virement » (I sent my transfer): your request goes to waiting for validation. 5) Transfers are checked every evening between 5 and 6 pm. Then you get the Supporter role on Discord and the Supporter key in the launcher (« Mods facultatifs »).
+- Support program, what the key gives: the offers of the Supporter content (dealer and jobs). Without a key, or when it ends, you keep your vehicles and see this content in convoy, but you no longer have its offers. A Twitch subscription is voluntary support: it does not give the key. The server, Winter, the engine sounds, the game trucks' parts and the improved game trailers stay free.
+- Supporter content, tyres: new forest tyres for trucks and new chain styles. They come with the Support module and need the key.
+- Supporter content already there: the wrecker, the lowboy and its tank also move to the Supporter key.
+
+Fixes and adjustments
+- Pay: the side-dump triple train (30+30+30) paid about $225 to $250 a mile. It now pays like the 53 ft doubles: about $163 a mile in the offers. Other trailers do not change. If you had already accepted a job with this train before the update, we have not yet checked in game what happens to it.
+- Maximum load: every tridem trailer now follows the legal Québec limit for its axle spacing (21,000, 24,000 or 26,000 kg), instead of 23,000 kg for all. 151 trailers out of 606 change: 75 gain 1,000 kg, 66 lose 2,000 kg and 10 doubles lose 4,000 kg. Four-axle trailers keep 34,000 kg. No trailer is removed or hidden.
+- Pay: pay follows the trailer's real load. With the new loads, 24 cargoes pay 3.1 % to 8.6 % more.
+- Long hauls: livestock (cattle, pigs, sheep), stones, soil, gravel and geotextile rolls are no longer capped at 249 or 373 miles. Like the other cargoes, only your Long distance skill limits the distance.
+- Seat (F4): the seat goes lower in 4 trucks: Kenworth T680 2022, Kenworth W900, Volvo VNL 2025 and Western Star 5700XE (13 cm of downward travel instead of 10 cm). The Peterbilt 579 goes to 11 cm. The other 12 trucks stay at 10 cm: lower, the dashboard would be cut off on screen.
+- Chains: in winter, the free chains on trucks grip a little better (about 9 % more), so they hold the road better than any bare tyre.
+- Winter, windshield: snow sticks for less time, drops run more toward the sides of each window, and up to 8 flakes and 8 wet drops show at once (before: 5).
+- Trucks: the Volvo VNL 2018 and the Volvo VNR Electric now have their own seat settings file. The settings do not change for you: they keep the game engine's.
+
+Unchanged
+- Weather, Physics and Community: the same as in 3.0.82.1, nothing to download.
+- The Christmas mod stays withdrawn for this year. It comes back next year, more complete.
+- No part is removed in this version.
+- Your saves load as before.
+
+Have a good drive!
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
