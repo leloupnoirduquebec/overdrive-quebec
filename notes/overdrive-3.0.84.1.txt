@@ -1,0 +1,48 @@
+OVERDRIVE QUÉBEC 3.0.84.1 — NOTES DE MISE À JOUR
+
+En bref : 2 nouveaux moteurs (Cummins KTA et CAT C12) sur le Kenworth W900 et le Peterbilt 389, des pièces neuves et refaites pour le 389, et la neige qui lève derrière les pneus sur les routes d'hiver.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAUX MOTEURS : CUMMINS KTA ET CAT C12
+━━━━━━━━━━━━━━━━━━━━
+- Cummins KTA (19 L), sur le Kenworth W900 et le Peterbilt 389 : 525 HP / 1 575 lb-pi, 545 HP / 1 595 lb-pi, 575 HP / 1 625 lb-pi, 600 HP / 1 650 lb-pi, et 600 HP hors norme / 2 250 lb-pi.
+- CAT C12 (12 L), sur le Kenworth W900 et le Peterbilt 389 : 500 HP / 1 855 lb-pi, 545 HP / 2 020 lb-pi, 575 HP / 2 130 lb-pi, 600 HP / 2 225 lb-pi, et 600 HP hors norme / 2 250 lb-pi.
+- Prix : le KTA coûte environ 60 000 $ (68 600 $ hors norme), le C12 environ 23 800 $.
+- Ce sont des moteurs d'avant le DEF : ils vont avec les réservoirs sans DEF du W900.
+- Leurs sons sont ceux de Slav Jerry (« Cummins KTA Straight pipe sound » et « CAT C12 Straight pipe sound »), avec sa permission. Merci Slav Jerry !
+- Quelques moteurs déjà en vente changent de prix de 10 $ à 50 $ (ordre du magasin). Aucune puissance ni aucun couple ne change.
+
+━━━━━━━━━━━━━━━━━━━━
+PETERBILT 389 : PIÈCES NEUVES ET REFAITES
+━━━━━━━━━━━━━━━━━━━━
+- Pare-soleil : les 3 modèles ont leur vraie hauteur (20 DEL : 13,5 po aux bouts et 10 po au centre ; 6 DEL : 16 po et 15 po ; à trous : 15 po). Leurs bouts rejoignent le coin avant de la cabine, comme ceux du jeu.
+- Cheminées droites : la gaine est refaite en bandes plates noires mates (7 po et 8 po, toutes les cabines).
+- Réservoirs : le magasin montre leur vraie capacité (nos réservoirs de 400 gal contiennent 396 gal ; cabine de jour : 378 gal).
+- Nouveaux réservoirs de 450 gal sur le châssis long : avec la boîte à marches derrière en 6x4 ; en 8x6, au choix 450 gal sans boîte ou 396 gal avec la boîte.
+- Barre de feux entre les réservoirs : 5 feux ronds rouges (position et frein), peinte ou en inox poli, 190 $. Elle suit chaque réservoir.
+- Pare-chocs large à bouts en onglet, chromé ou peint, sur toutes les cabines.
+- Barre de 5 feux rouges au dos de la cabine, sur la tôle ou sur la bande inox. La barre à 7 feux reste.
+- Vue de conduite : la caméra peut maintenant descendre de 13 cm (avant : 10 cm).
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : NEIGE SOUS LES PNEUS
+━━━━━━━━━━━━━━━━━━━━
+- Sur les routes d'hiver, la neige lève derrière les pneus, même par beau temps (avant : rien, ou du gravier).
+- Les pneus de ton camion et de tes remorques font le son de la neige du jeu.
+- L'adhérence ne change pas : les routes tiennent comme avant.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Aucune pièce de camion ni de remorque n'est retirée.
+- Tes sauvegardes se chargent comme avant.
+- À télécharger : environ 28 Mo si tu as la 3.0.83.1 (25 modules changent).
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
