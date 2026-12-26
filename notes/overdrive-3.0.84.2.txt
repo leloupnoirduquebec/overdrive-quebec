@@ -1,0 +1,89 @@
+OVERDRIVE QUÉBEC 3.0.84.2 — NOTES DE MISE À JOUR
+
+En bref : l'Hiver au complet. Des routes d'hiver qui ne paraissent plus mouillées, des cours en vraie neige tapée, des arbres nus avec de la neige sur les branches, des roches, des toits et des sommets blancs, et de la glace sur des rivières et des petits lacs.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LES ROUTES
+━━━━━━━━━━━━━━━━━━━━
+- La chaussée enneigée est mate : elle ne paraît plus mouillée ni luisante, y compris sur les routes des DLC de carte.
+- Tes pneus croustillent dans la neige.
+- Derrière les roues, la neige lève en nuage blanc et doux, sans petits points gris.
+- Les traces de roues se raccordent mieux aux carrefours et ne s'arrêtent plus d'un coup sec. Les bretelles qui n'en avaient pas ont les leurs.
+- Les petits chemins de terre sont enneigés eux aussi.
+- De loin, les grands ponts gardent leur route d'hiver.
+- Péages : les traces de roues mènent aux guérites, sur les voies.
+- L'adhérence ne baisse nulle part. Une route qui paraissait mouillée tient jusqu'à environ 11 % mieux.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LES COURS ET LES RELAIS
+━━━━━━━━━━━━━━━━━━━━
+- Cours d'entreprise : une neige tapée par les camions, avec des passages de roues. Avant, elles avaient l'air de béton blanc. Tu les vois de loin aussi.
+- Stations-service et relais routiers : le même sol d'hiver que les cours. Les balances ont leur neige et leurs traces.
+- De la neige sur la marchandise dehors, les conteneurs et les machines arrêtées. Sur les piles de billots, elle suit chaque billot.
+- Ce qui est sous un toit reste au sec. Cette neige n'a pas de collision.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LES VILLES ET LES VILLAGES
+━━━━━━━━━━━━━━━━━━━━
+- Cours arrière, places publiques, terrains de tennis et de basket : sous la neige.
+- Piscines : fini l'eau bleue, elles sont blanches.
+- Le parc aquatique et les fontaines de ville sont fermés pour l'hiver : de la neige et de la glace, plus d'eau bleue.
+- Les murs restent comme ils sont : la neige est seulement où elle tomberait pour vrai.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LES ARBRES ET LES CHAMPS
+━━━━━━━━━━━━━━━━━━━━
+- Érables, bouleaux, trembles, peupliers : plus de feuilles, et de la neige sur les branches. De loin, les murs d'arbres suivent.
+- Conifères : la neige est posée en coussins sur les branches, avec le vert et l'ombre dessous. Avant, l'arbre au complet était gris-blanc.
+- Les chênes et les hêtres gardent leurs feuilles brunes, avec de la neige sur le dessus.
+- Buissons et haies : de la neige sur le dessus, de près comme de loin.
+- Vignes : nues. Rizières : en paille, comme après la récolte.
+- Herbe et petites plantes : du givre et un peu de neige, au lieu de touffes foncées. Pareil des deux côtés de la route.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LES MONTAGNES ET LES ROCHES
+━━━━━━━━━━━━━━━━━━━━
+- Les hauts sommets sont d'un blanc bleuté pâle, comme de la glace.
+- Falaises et roches : de la neige sur le dessus et dans les fentes. Les murs à pic gardent leur roche. La mousse verte d'été est partie.
+- Collines : la même neige de près et de loin. Les collines brunes de l'Oregon ont leur neige, au pied et sur le dessus.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LA GLACE
+━━━━━━━━━━━━━━━━━━━━
+- Des bouts de rivières sont gelés près de certains ponts, avec un bord cassé et des glaçons où l'eau est libre. Surveille Dubuque, Sioux City, Great Falls et Huron.
+- Des cabanes de pêche sur la glace. De la fumée sort de certaines, et des fenêtres sont allumées.
+- Les petits lacs et les étangs calmes sont gelés, avec de la neige dessus. Les grands lacs, la mer et l'eau qui bouge restent libres.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LES TOITS
+━━━━━━━━━━━━━━━━━━━━
+- Beaucoup plus de bâtiments ont leur neige sur le toit, de près comme de loin : maisons, abris, silos, entrepôts, roulottes de chantier, postes de péage, cabines de signaux des chemins de fer de l'Oklahoma.
+- La neige des toits est deux fois plus fine de près.
+- Des garages, des entrepôts et des maisons qui étaient blancs seulement à moitié ont maintenant leur neige.
+- La saleté du jeu ne passe plus par-dessus la neige des toits.
+- Toits et véhicules stationnés : les petits traits noirs au bord de la neige sont corrigés.
+- Grands ponts à poutres d'acier : la neige ne fait plus un plafond blanc au-dessus du vide.
+
+━━━━━━━━━━━━━━━━━━━━
+HIVER : LA LUMIÈRE
+━━━━━━━━━━━━━━━━━━━━
+- De jour, les ombres sur la neige sont plus douces et moins bleues.
+- Au coucher du soleil, la neige rosit seulement où le soleil la touche.
+- La nuit, les flocons près des lampes ne sont plus noirs.
+
+━━━━━━━━━━━━━━━━━━━━
+REJOINS LE DISCORD DU BUNKER QC : discord.gg/CAjuf5gvy9
+━━━━━━━━━━━━━━━━━━━━
+- Convois, entraide, annonces et la communauté gaming québécoise (16 ans et plus) : https://discord.gg/CAjuf5gvy9
+- Le site d'Overdrive Québec : https://overdrivequebec.ca
+- Tu les vois aussi en jeu, sur les écrans de nouvelles des panneaux publicitaires.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Aucune pièce de camion ni de remorque n'est retirée.
+- Tes sauvegardes se chargent comme avant.
+- Le lanceur ne change pas : garde celui que tu as.
+- À télécharger : environ 3,8 Go si tu as la 3.0.84.1 (2 modules changent).
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.

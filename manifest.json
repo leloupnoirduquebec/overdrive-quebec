@@ -53,6 +53,22 @@
   },
   "news": [
     {
+      "date": "2026-12-26",
+      "title": "Overdrive Québec 3.0.84.2 : l'Hiver au complet : routes, cours en neige tapée, arbres nus, roches, toits, sommets et rivières gelées",
+      "text": "Hiver : les routes ne paraissent plus mouillées ni luisantes, les pneus croustillent dans la neige et un nuage blanc et doux lève derrière les roues. Les cours d'entreprise, les stations-service et les relais ont une neige tapée par les camions, avec des traces. Les érables et les bouleaux n'ont plus de feuilles et portent leur neige sur les branches, comme les conifères et les buissons. Il y a de la neige sur les roches, les falaises et la marchandise dehors, du givre sur l'herbe, des sommets glacés et des collines blanches jusqu'au loin. Des bouts de rivières et des petits lacs sont gelés, avec des cabanes de pêche. Beaucoup plus de toits ont leur neige, sans traits noirs au bord. L'adhérence ne baisse nulle part : une route qui paraissait mouillée tient jusqu'à environ 11 % mieux. Téléchargement : environ 3,8 Go si tu as la 3.0.84.1. Aucune pièce de camion ni de remorque n'est retirée. Les détails sont dans les notes complètes. Tes sauvegardes se chargent comme avant. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
+      "popup": false,
+      "notes": {
+        "file": "notes/overdrive-3.0.84.2.txt",
+        "sha256": "80ca9a1827e321ef14b0c0f06dd97e45bcb138a1f9b3b17a131b4c3e87022ff1",
+        "sizeBytes": 6206
+      },
+      "image": {
+        "file": "affiches/affiche-3.0.84.2.png",
+        "sha256": "8f8e5a1018e95c3fc22fe8d6f94ac3d0ee608cefd4751c7d0930230a6aa93493",
+        "sizeBytes": 777043
+      }
+    },
+    {
       "date": "2026-12-17",
       "title": "Overdrive Québec 3.0.84.1 : 2 nouveaux moteurs pour le W900 et le 389, des pièces neuves pour le 389 et la neige qui lève sous les pneus",
       "text": "Rien n'est encore vu en jeu : tout ce qui suit devrait marcher comme décrit. Nouveaux moteurs : le Cummins KTA et le CAT C12 arrivent sur le Kenworth W900 et le Peterbilt 389, de 500 à 600 HP, avec les sons de Slav Jerry (avec sa permission). Peterbilt 389 : des pièces neuves et refaites, dont des réservoirs plus longs, une barre de feux entre les réservoirs et un pare-chocs large ; la vue de conduite peut descendre plus bas. Hiver : sur les routes d'hiver, la neige lève derrière les pneus et tes pneus font le son de la neige ; l'adhérence ne change pas. Quelques moteurs déjà en vente changent de prix de 10 à 50 dollars ; aucune puissance ne change. Téléchargement : environ 28 Mo si tu as la 3.0.83.1. Aucune pièce de camion ni de remorque n'est retirée. Les détails sont dans les notes complètes. Tes sauvegardes se chargent comme avant. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
@@ -1520,12 +1536,12 @@
     },
     {
       "name": "Overdrive Québec — Base",
-      "version": "3.0.84.1",
+      "version": "3.0.84.2",
       "source": "direct",
       "fileName": "overdrive-base.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.84.1.scs",
-      "sha256": "a42aa745d19e8b1d6efc205625957f398d0e9df08ef5f529b764d701ce5aae48",
-      "sizeBytes": 869013,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-base-3.0.84.2.scs",
+      "sha256": "e748d280623b3e079adfcf360ad904ea84d27071039f0c9b5dcc0e2511f0bdfa",
+      "sizeBytes": 811352,
       "required": true,
       "loadOrder": 71
     },
@@ -1597,12 +1613,12 @@
     },
     {
       "name": "Overdrive Québec — Hiver",
-      "version": "3.0.83.1",
+      "version": "3.0.84.2",
       "source": "direct",
       "fileName": "overdrive-hiver.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.83.1.scs",
-      "sha256": "a6781f5c5501c321f098d3bb8520797fb9284cb8c52856e9c3fa4743cccf09ef",
-      "sizeBytes": 8037840916,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.84.2.scs",
+      "sha256": "3f19106d6d5e71576e4b32f9b23d0afda3812ad8ceed45bf1132c3f2b377d8ae",
+      "sizeBytes": 9568282460,
       "required": true,
       "loadOrder": 78
     },
@@ -2101,6 +2117,16 @@
       "sizeBytes": 3458619
     },
     {
+      "fileName": "overdrive-hiver.scs",
+      "fromSha256": "a6781f5c5501c321f098d3bb8520797fb9284cb8c52856e9c3fa4743cccf09ef",
+      "fromSizeBytes": 8037840916,
+      "toSha256": "3f19106d6d5e71576e4b32f9b23d0afda3812ad8ceed45bf1132c3f2b377d8ae",
+      "format": "odpatch1",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.84.2.scs.a6781f5c5501c321.odpatch",
+      "sha256": "c0881e4ae803f6df8ae8d6c57ac9fec87b7a4b30cd8e1ba2586cf3c219769f6d",
+      "sizeBytes": 3721708292
+    },
+    {
       "fileName": "overdrive-camion-389.scs",
       "fromSha256": "5f1f12f19450b8552f177b2e6774bd38f5782bf56b3ee32431ee9a0f52e0b450",
       "fromSizeBytes": 77223725,
@@ -2311,5 +2337,5 @@
       "sizeBytes": 11024
     }
   ],
-  "serial": 20261217214604
+  "serial": 20261226182439
 }
