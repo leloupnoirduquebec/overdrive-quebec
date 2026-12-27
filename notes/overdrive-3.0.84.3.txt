@@ -1,0 +1,31 @@
+OVERDRIVE QUÉBEC 3.0.84.3 — NOTES DE MISE À JOUR
+
+Un nouveau camion lourd, le C500, et son fardier font leur entrée sur les routes d'Overdrive Québec.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Tous les autres modules sont les mêmes qu'en 3.0.84.2.
+- Aucune pièce de camion ni de remorque n'est retirée.
+- Tes sauvegardes se chargent comme avant.
+- Le lanceur ne change pas : garde celui que tu as.
+- À télécharger : environ 27 Mo si tu as la 3.0.84.2 (1 module de plus).
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+Bonne route!
+
+ENGLISH
+
+A new heavy truck, the C500, and its lowbed make their debut on the roads of Overdrive Québec.
+
+Unchanged
+- Every other module is the same as in 3.0.84.2.
+- No truck or trailer part is removed.
+- Your saves load as before.
+- The launcher does not change: keep the one you have.
+- Download: about 27 MB if you have 3.0.84.2 (1 more module).
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
+
+Have a good drive!

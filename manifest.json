@@ -53,6 +53,17 @@
   },
   "news": [
     {
+      "date": "2026-12-27",
+      "title": "Overdrive Québec 3.0.84.3 : le C500 et son fardier",
+      "text": "Un nouveau camion lourd, le C500, et son fardier font leur entrée sur les routes d'Overdrive Québec. Tous les autres modules sont les mêmes. Téléchargement : environ 27 Mo si tu as la 3.0.84.2. Aucune pièce de camion ni de remorque n'est retirée. Tes sauvegardes se chargent comme avant. Mise à jour : ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu.",
+      "popup": false,
+      "notes": {
+        "file": "notes/overdrive-3.0.84.3.txt",
+        "sha256": "03dc26278f2a4b86de321a54cf53fc48fb8889621e6224b4fe5fcf4f60767657",
+        "sizeBytes": 1271
+      }
+    },
+    {
       "date": "2026-12-26",
       "title": "Overdrive Québec 3.0.84.2 : l'Hiver au complet : routes, cours en neige tapée, arbres nus, roches, toits, sommets et rivières gelées",
       "text": "Hiver : les routes ne paraissent plus mouillées ni luisantes, les pneus croustillent dans la neige et un nuage blanc et doux lève derrière les roues. Les cours d'entreprise, les stations-service et les relais ont une neige tapée par les camions, avec des traces. Les érables et les bouleaux n'ont plus de feuilles et portent leur neige sur les branches, comme les conifères et les buissons. Il y a de la neige sur les roches, les falaises et la marchandise dehors, du givre sur l'herbe, des sommets glacés et des collines blanches jusqu'au loin. Des bouts de rivières et des petits lacs sont gelés, avec des cabanes de pêche. Beaucoup plus de toits ont leur neige, sans traits noirs au bord. L'adhérence ne baisse nulle part : une route qui paraissait mouillée tient jusqu'à environ 11 % mieux. Téléchargement : environ 3,8 Go si tu as la 3.0.84.1. Aucune pièce de camion ni de remorque n'est retirée. Les détails sont dans les notes complètes. Tes sauvegardes se chargent comme avant. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
@@ -1865,6 +1876,17 @@
       "loadOrder": 100
     },
     {
+      "name": "Overdrive Québec — C500",
+      "version": "3.0.84.3",
+      "source": "direct",
+      "fileName": "overdrive-c500.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.3.scs",
+      "sha256": "f26008ce5a427916c68a8f808c48b32ad7e8cec80d3267e3caf6824843bfc9bd",
+      "sizeBytes": 27477756,
+      "required": true,
+      "loadOrder": 101
+    },
+    {
       "name": "Ultimate Graphics Mod ATS",
       "source": "workshop",
       "workshopId": "3491882019",
@@ -1889,6 +1911,18 @@
       "sizeBytes": 229891,
       "required": false,
       "role": "beta_depanneuse",
+      "loadOrder": 110
+    },
+    {
+      "name": "Clé C500",
+      "version": "3.0.84.3",
+      "source": "direct",
+      "fileName": "overdrive-c500-cle.scs",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-cle-3.0.84.3.scs",
+      "sha256": "05346421fdc11559813115e4a1066805c2de779ebdc1d77fa10ab491000e30aa",
+      "sizeBytes": 64672,
+      "required": false,
+      "role": "adm_test",
       "loadOrder": 110
     }
   ],
@@ -2337,5 +2371,5 @@
       "sizeBytes": 11024
     }
   ],
-  "serial": 20261226182439
+  "serial": 20261227204215
 }
