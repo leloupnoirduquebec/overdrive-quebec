@@ -53,6 +53,17 @@
   },
   "news": [
     {
+      "date": "2026-12-28",
+      "title": "Overdrive Québec 3.0.84.4 : le C500 corrigé et une remorque forestière",
+      "text": "Le C500 est corrigé : ses quatre miroirs montrent la route, sa cabine est fixée au châssis, ses lampes du toit ont un faisceau large, et l'échappement, le treuil, les chaînes et les ailes sont refaits. Nouveau : une remorque forestière à cinq essieux et huit charges de bois, en offres de fret, à prendre avec ta propre remorque. Tous les autres modules sont les mêmes. Téléchargement : environ 160 Mo si tu as la 3.0.84.3. Un C500 déjà acheté garde toutes ses pièces. Mise à jour : ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu.",
+      "popup": false,
+      "notes": {
+        "file": "notes/overdrive-3.0.84.4.txt",
+        "sha256": "51e7766d6df69badb30b522db9b8e4cdc7fb915459837868e4524c88939cb364",
+        "sizeBytes": 3361
+      }
+    },
+    {
       "date": "2026-12-27",
       "title": "Overdrive Québec 3.0.84.3 : le C500 et son fardier",
       "text": "Un nouveau camion lourd, le C500, et son fardier font leur entrée sur les routes d'Overdrive Québec. Tous les autres modules sont les mêmes. Téléchargement : environ 27 Mo si tu as la 3.0.84.2. Aucune pièce de camion ni de remorque n'est retirée. Tes sauvegardes se chargent comme avant. Mise à jour : ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu.",
@@ -1877,12 +1888,12 @@
     },
     {
       "name": "Overdrive Québec — C500",
-      "version": "3.0.84.3",
+      "version": "3.0.84.4",
       "source": "direct",
       "fileName": "overdrive-c500.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.3.scs",
-      "sha256": "f26008ce5a427916c68a8f808c48b32ad7e8cec80d3267e3caf6824843bfc9bd",
-      "sizeBytes": 27477756,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.4.scs",
+      "sha256": "d0c4612cb34be7184522c96a2f32a85866fe4ee7b1cdca5aea4d58f3479bb99f",
+      "sizeBytes": 160435345,
       "required": true,
       "loadOrder": 101
     },
@@ -1915,15 +1926,15 @@
     },
     {
       "name": "Clé C500",
-      "version": "3.0.84.3",
+      "version": "3.0.84.4",
       "source": "direct",
       "fileName": "overdrive-c500-cle.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-cle-3.0.84.3.scs",
-      "sha256": "05346421fdc11559813115e4a1066805c2de779ebdc1d77fa10ab491000e30aa",
-      "sizeBytes": 64672,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-cle-3.0.84.4.scs",
+      "sha256": "f4df653c909f0f390f2a470fcf1a9a76010314232a4fcf0e0dc21901a857d2ad",
+      "sizeBytes": 83329,
       "required": false,
       "role": "adm_test",
-      "loadOrder": 110
+      "loadOrder": 111
     }
   ],
   "onlyListedMods": true,
@@ -2371,5 +2382,5 @@
       "sizeBytes": 11024
     }
   ],
-  "serial": 20261227204215
+  "serial": 20261228223009
 }

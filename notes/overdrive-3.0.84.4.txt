@@ -1,0 +1,69 @@
+OVERDRIVE QUÉBEC 3.0.84.4 — NOTES DE MISE À JOUR
+
+Le C500 est corrigé, et une remorque forestière arrive avec ses charges de bois.
+
+━━━━━━━━━━━━━━━━━━━━
+LE C500
+━━━━━━━━━━━━━━━━━━━━
+- Les quatre miroirs montrent la route.
+- La cabine est fixée au châssis.
+- Les lampes du toit ont un faisceau large. Les lampes du pare-buffle sont réglées de nouveau.
+- L'échappement, le treuil, les chaînes et les ailes sont refaits.
+- Le concessionnaire offre seulement les roues de 20 pouces du C500. Un C500 déjà acheté garde ses roues et toutes ses pièces.
+
+━━━━━━━━━━━━━━━━━━━━
+LA REMORQUE FORESTIÈRE
+━━━━━━━━━━━━━━━━━━━━
+- Cinq essieux, six bancs, douze poteaux.
+- Huit charges de bois, six essences : épinette, tremble, érable, douglas, pin ponderosa et cèdre rouge.
+- Ce sont des offres de fret : tu les prends avec ta propre remorque forestière.
+- Tout le monde la voit sur la route.
+
+━━━━━━━━━━━━━━━━━━━━
+SI TU AS LA CLÉ C500
+━━━━━━━━━━━━━━━━━━━━
+- La clé met en vente le C500, son fardier et la remorque forestière.
+- Dans le gestionnaire de mods du jeu, place la « Clé C500 » tout en haut, au-dessus de la « Clé Supporteur ». Fais-le à la main : le lanceur ne change pas l'ordre.
+- Si elle est en dessous, la remorque forestière n'est pas en vente et tu n'as pas ses charges.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Tous les autres modules sont les mêmes qu'en 3.0.84.3.
+- Le lanceur ne change pas : garde celui que tu as.
+- À télécharger : environ 160 Mo si tu as la 3.0.84.3 (1 module).
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+Bonne route!
+
+ENGLISH
+
+The C500 is corrected, and a log trailer arrives with its wood loads.
+
+The C500
+- Its four mirrors show the road.
+- The cab is fixed on the frame.
+- The roof lamps have a wide beam. The bull bar lamps are aimed again.
+- The exhaust, the winch, the chains and the fenders are made again.
+- The dealer offers the C500's own 20 inch wheels only. A C500 you already own keeps its wheels and all its parts.
+
+The log trailer
+- Five axles, six bunks, twelve stakes.
+- Eight wood loads, six species: spruce, aspen, maple, Douglas fir, ponderosa pine and red cedar.
+- They are freight offers: you take them with your own log trailer.
+- Everyone sees it on the road.
+
+If you have the C500 key
+- The key puts the C500, its lowbed and the log trailer on sale.
+- In the game's mod manager, put « Clé C500 » at the very top, above « Clé Supporteur ». Do it by hand: the launcher does not change the order.
+- If it is below, the log trailer is not for sale and you do not get its loads.
+
+Unchanged
+- Every other module is the same as in 3.0.84.3.
+- The launcher does not change: keep the one you have.
+- Download: about 160 MB if you have 3.0.84.3 (1 module).
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
+
+Have a good drive!
