@@ -53,6 +53,12 @@
   },
   "news": [
     {
+      "date": "2026-12-29",
+      "title": "Lanceur 0.9.33 : une cabine de camion, Solo ou Multijoueur, et plus de musique dans l'application",
+      "text": "Rien n'est encore vu par les joueurs : tout ce qui suit devrait marcher comme décrit. Nouveau : l'application a changé de visage. Tu es assis dans une cabine de camion, et les touches de la planche de bord t'amènent à tes mods, à ton logbook, aux classements, au Bunker et aux réglages. En ouvrant, tu choisis comment tu roules, Solo ou Multijoueur ; tu changes quand tu veux, dans la cabine. Tu choisis aussi la langue de l'application, français ou anglais, dans « Réglages et aide ». Mieux : un téléchargement coupé reprend où il était, et l'application te dit pourquoi il s'est arrêté. Retiré : la musique et les sons de l'application, avec le bouton de musique et le réglage du volume. Elle est maintenant muette et ne télécharge plus de chansons ; celles que l'ancienne version gardait sur ton PC (jusqu'à 85 Mo) s'effacent toutes seules au premier démarrage. La vidéo d'un événement s'ouvre dans ton navigateur, avec le son. Dans le jeu, le bip de rappel de la tablette du Logbook reste. Corrections de sécurité. Tes autres réglages restent. L'application 0.9.33 ne change ni tes mods ni tes sauvegardes. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
+      "popup": false
+    },
+    {
       "date": "2026-12-28",
       "title": "Overdrive Québec 3.0.84.4 : le C500 corrigé et une remorque forestière",
       "text": "Le C500 est corrigé : ses quatre miroirs montrent la route, sa cabine est fixée au châssis, ses lampes du toit ont un faisceau large, et l'échappement, le treuil, les chaînes et les ailes sont refaits. Nouveau : une remorque forestière à cinq essieux et huit charges de bois, en offres de fret, à prendre avec ta propre remorque. Tous les autres modules sont les mêmes. Téléchargement : environ 160 Mo si tu as la 3.0.84.3. Un C500 déjà acheté garde toutes ses pièces. Mise à jour : ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu.",
@@ -2382,5 +2388,5 @@
       "sizeBytes": 11024
     }
   ],
-  "serial": 20261228223009
+  "serial": 20261229182644
 }

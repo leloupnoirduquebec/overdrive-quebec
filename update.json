@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.31",
+  "version": "0.9.33",
   "minimumSupportedVersion": "0.9.28",
   "mandatory": false,
-  "notes": "Nouveau : une carte « Soutenir le serveur » sur l'accueil, quand le programme de soutien est ouvert. Elle ouvre une fenêtre qui explique les trois paliers (10 $ pour 30 jours, 18 $ pour 60 jours, 25 $ pour 90 jours), te donne le code de ta demande et reste ouverte pendant ton virement Interac.",
-  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.31.exe",
-  "sizeBytes": 87164947,
-  "sha256": "b921e4e661348bdfdb91f92ed5a5ea81a7dc48fd2f9bdd7a97b3c7240bf63fa6",
-  "published": "2026-12-13"
+  "notes": "Nouveau : l'application a changé de visage. Tu es assis dans une cabine de camion. Les touches de la planche de bord t'amènent à tes mods, à ton logbook, aux classements, au Bunker et aux réglages.",
+  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.33.exe",
+  "sizeBytes": 80535032,
+  "sha256": "283d7884b3feb19c6773bb80f1bc55a0f2dfcd8d27f53f39ecc42d72e3b1c25a",
+  "published": "2026-12-29"
 }
