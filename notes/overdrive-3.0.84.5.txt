@@ -1,0 +1,167 @@
+OVERDRIVE QUÉBEC 3.0.84.5 — NOTES DE MISE À JOUR
+
+En bref : chaque camion a maintenant son propre mod, le C500 a des moteurs de 675 HP et l'Hiver perd ses taches vertes.
+
+━━━━━━━━━━━━━━━━━━━━
+À FAIRE UNE FOIS
+━━━━━━━━━━━━━━━━━━━━
+- Ferme le jeu et ouvre le lanceur. Il installe la mise à jour.
+- Dans la ronde de sécurité, appuie sur « Mettre de côté ». Les anciens mods Dépanneuse et Benne sortent de ton dossier. Rien n'est supprimé.
+- Dans le gestionnaire de mods du jeu, décoche Dépanneuse et Benne s'ils sont encore là.
+- Leur contenu est maintenant dans le mod Soutien. Tu gardes ta dépanneuse et ta benne.
+
+━━━━━━━━━━━━━━━━━━━━
+CHAQUE CAMION A SON MOD
+━━━━━━━━━━━━━━━━━━━━
+- Chaque camion a ses propres pièces, ses propres images et ses propres textes. Une correction sur un camion ne touche plus les autres.
+- La dépanneuse, la benne et le convoi de la tour éolienne sont maintenant dans le mod Soutien.
+- Les cheminées perforées à bout bleui, coupées en angle, ont tous leurs trous ouverts.
+
+━━━━━━━━━━━━━━━━━━━━
+LE C500
+━━━━━━━━━━━━━━━━━━━━
+- Vingt moteurs de 675 HP arrivent, un par modèle déjà offert. Chacun garde le son de son modèle.
+- Dix-huit boîtes de vitesses renforcées vont avec ces moteurs.
+- La remorque forestière en vente a un seul essieu directeur en avant et un grand coffre de chaque côté.
+- Le C500, son fardier et sa remorque forestière s'achètent seulement avec la clé C500. La clé Supporteur ne les ouvre pas.
+- Si tu as la clé C500 : dans le gestionnaire de mods du jeu, place-la tout en haut, au-dessus de la « Clé Supporteur ». Fais-le à la main, le lanceur ne change pas l'ordre. Si elle est en dessous, la remorque forestière n'est pas en vente et tu n'as pas ses charges.
+- Les essuie-glaces reposent dans un vrai puits derrière le capot.
+- Ce que tu as déjà acheté reste : ton C500, ses pièces et ta remorque forestière à cinq essieux.
+
+━━━━━━━━━━━━━━━━━━━━
+L'HIVER
+━━━━━━━━━━━━━━━━━━━━
+- Les grandes taches vertes au bord des routes sont blanches. Les toits verts aussi.
+- 21 toits restent un peu verts.
+
+━━━━━━━━━━━━━━━━━━━━
+LA TOUR ÉOLIENNE
+━━━━━━━━━━━━━━━━━━━━
+- La tour est 10 % plus mince. Elle garde sa longueur et son poids.
+- Elle roule sur une vraie remorque : un mât, deux vérins et quatre griffes tiennent la tour à chaque bout.
+
+━━━━━━━━━━━━━━━━━━━━
+LA BENNE
+━━━━━━━━━━━━━━━━━━━━
+- La benne et sa remorque ont cinq poteaux de chaque côté.
+- La porte a deux raidisseurs, de vrais loquets, des verrous à vis et des chaînes.
+- Une plaque OVERDRIVE en métal est rivetée sur la porte du camion et sur celle de la remorque.
+- Un réservoir d'huile, son filtre et ses valves sont devant les roues arrière, avec leurs tuyaux.
+- La charrue a son déflecteur en caoutchouc, ses ressorts et ses boulons. L'aile a une vraie courbe, un mât en acier et un vérin avec ses boyaux.
+- La grandeur, le poids, les couleurs et les lumières ne changent pas.
+
+━━━━━━━━━━━━━━━━━━━━
+LA CLÉ SUPPORTEUR
+━━━━━━━━━━━━━━━━━━━━
+- La benne International 9900i était offerte à tous. Elle s'achète maintenant avec la clé Supporteur. Si tu as déjà la benne, tu la gardes.
+- Les contrats de la benne étaient gratuits aussi. Ils demandent maintenant la clé Supporteur.
+- Les contrats de la tour éolienne étaient gratuits. Ils demandent maintenant la clé Supporteur.
+- Tout le monde voit la benne et la tour sur la route, avec ou sans la clé.
+
+━━━━━━━━━━━━━━━━━━━━
+POUR BIEN COMMENCER
+━━━━━━━━━━━━━━━━━━━━
+- Les camions que le jeu vend à un nouveau chauffeur, neufs ou d'occasion, se débloquent au même niveau que dans le jeu de base. Avant, notre moteur et notre boîte demandaient un niveau plus haut.
+- L'International 9900i se vend neuf chez ses concessionnaires, une offre par cabine.
+- Le Western Star 5700XE se vend neuf chez les concessionnaires Western Star, une offre par cabine.
+
+━━━━━━━━━━━━━━━━━━━━
+LA DÉPANNEUSE
+━━━━━━━━━━━━━━━━━━━━
+- Elle a un seul châssis officiel. Les anciens châssis d'essai sont retirés, avec presque tous ses autres réservoirs et câbles, ses marches, ses barres de lampes, ses barres de jupe et deux tableaux de bord.
+- Si ta dépanneuse portait une de ces pièces, le jeu te propose une pièce de remplacement.
+- Une dépanneuse neuve coûte maintenant 694 900 $, comme une vraie. Réparer son châssis ou sa cabine coûte donc plus cher aussi.
+
+━━━━━━━━━━━━━━━━━━━━
+LES LUMIÈRES
+━━━━━━━━━━━━━━━━━━━━
+- Les basses lumières de nos phares se fondent dans la route, sans ligne droite.
+- Les lumières jaunes de nos remorques à billots ont leur halo.
+
+━━━━━━━━━━━━━━━━━━━━
+LES GROSSES CHARGES
+━━━━━━━━━━━━━━━━━━━━
+- La limite de poids des États monte, pour suivre le plus lourd de nos ensembles.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- À télécharger : environ 335 Mo si tu as la 3.0.84.4 (27 modules).
+- La Météo, la Physique et la Communauté sont les mêmes.
+- Tes sauvegardes se chargent comme avant.
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+Bonne route!
+
+ENGLISH
+
+In short: every truck now has its own mod, the C500 gets 675 HP engines, and Winter loses its green patches.
+
+To do once
+- Close the game and open the launcher. It installs the update.
+- In the safety round, press "Mettre de côté" (put aside). The old Dépanneuse and Benne mods leave your folder. Nothing is deleted.
+- In the game's mod manager, untick Dépanneuse and Benne if they are still there.
+- Their content is now in the Soutien mod. You keep your wrecker and your dump truck.
+
+Every truck has its mod
+- Every truck has its own parts, its own pictures and its own texts. A fix on one truck no longer touches the others.
+- The wrecker, the dump truck and the wind-tower convoy are now in the Soutien mod.
+- The perforated stacks with a blued tip, cut on an angle, have all their holes open.
+
+The C500
+- Twenty 675 HP engines arrive, one for each model already offered. Each keeps the sound of its model.
+- Eighteen stronger gearboxes go with these engines.
+- The log trailer on sale has a single steering axle in front and a large box on each side.
+- The C500, its lowbed and its log trailer can be bought only with the C500 key. The Supporter key does not open them.
+- If you have the C500 key: in the game's mod manager, put « Clé C500 » at the very top, above « Clé Supporteur ». Do it by hand, the launcher does not change the order. If it is below, the log trailer is not for sale and you do not get its loads.
+- The wipers rest in a real well behind the hood.
+- What you already bought stays: your C500, its parts and your five-axle log trailer.
+
+Winter
+- The big green patches along the roads are white. The green roofs too.
+- 21 roofs stay a little green.
+
+The wind tower
+- The tower is 10 % thinner. It keeps its length and its weight.
+- It rides on a real trailer: a mast, two cylinders and four claws hold the tower at each end.
+
+The dump truck
+- The dump body and its trailer have five posts on each side.
+- The gate has two braces, real latches, screw locks and chains.
+- A metal OVERDRIVE plate is riveted on the truck's gate and on the trailer's gate.
+- An oil tank, its filter and its valves sit ahead of the rear wheels, with their hoses.
+- The plow has its rubber deflector, its springs and its bolts. The wing has a real curve, a steel mast and a ram with its hoses.
+- Size, weight, colours and lights do not change.
+
+The Supporter key
+- The International 9900i dump truck was offered to everyone. It is now bought with the Supporter key. If you already have the dump truck, you keep it.
+- The dump truck's jobs were free too. They now need the Supporter key.
+- The wind-tower jobs were free. They now need the Supporter key.
+- Everyone sees the dump truck and the tower on the road, with or without the key.
+
+A good start
+- The trucks the game sells to a new driver, new or used, unlock at the same level as in the base game. Before, our engine and our gearbox asked for a higher level.
+- The International 9900i is sold new at its dealers, one offer per cab.
+- The Western Star 5700XE is sold new at the Western Star dealers, one offer per cab.
+
+The wrecker
+- It has one official chassis. The old trial chassis are removed, with almost all of its other tanks and cables, its steps, its light bars, its skirt bars and two dashboards.
+- If your wrecker had one of these parts, the game offers a replacement part.
+- A new wrecker now costs $694,900, like a real one. So repairing its chassis or its cab costs more too.
+
+Lights
+- The low beams of our headlights melt into the road, with no straight line.
+- The amber lights of our log trailers have their glow.
+
+Heavy loads
+- The States' weight limit goes up, to follow the heaviest of our combinations.
+
+Unchanged
+- Download: about 335 MB if you have 3.0.84.4 (27 modules).
+- Weather, Physics and Community are the same.
+- Your saves load as before.
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
+
+Have a good drive!
