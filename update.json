@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.33",
+  "version": "0.9.34",
   "minimumSupportedVersion": "0.9.28",
   "mandatory": false,
-  "notes": "Nouveau : l'application a changé de visage. Tu es assis dans une cabine de camion. Les touches de la planche de bord t'amènent à tes mods, à ton logbook, aux classements, au Bunker et aux réglages.",
-  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.33.exe",
-  "sizeBytes": 80535032,
-  "sha256": "283d7884b3feb19c6773bb80f1bc55a0f2dfcd8d27f53f39ecc42d72e3b1c25a",
-  "published": "2026-12-29"
+  "notes": "Nouveau : « Soutien » s'appelle maintenant « Soutiens le Bunker » dans le menu, et il est là aussi en mode Multijoueur. Tu y vois une photo de chaque contenu et la date de fin de ton soutien.",
+  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.34.exe",
+  "sizeBytes": 81829944,
+  "sha256": "d23c35e0a65c697973ad70b8f24fb414b77e27c36317974380c0f58a1a9640e7",
+  "published": "2026-12-30"
 }

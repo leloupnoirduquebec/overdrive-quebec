@@ -1,0 +1,125 @@
+OVERDRIVE QUÉBEC 3.0.84.6 — NOTES DE MISE À JOUR
+
+En bref : trois remorques à billots refaites, un tank réaliste, un C500 qui colle à la route et plus de transmissions en double.
+La dépanneuse s'appelle maintenant « Rotateur 75 t » : ses treuils de flèche sont cotés 60 000 lb.
+
+━━━━━━━━━━━━━━━━━━━━
+LES REMORQUES À BILLOTS
+━━━━━━━━━━━━━━━━━━━━
+- La courte, la longue et celle à poutre sont refaites.
+- En dessous, tu vois de vraies lames, des poches à air, des freins, des boyaux et des fils.
+- La courte et la longue ont un coffre en tôle diamant de chaque côté.
+- Des bandes rouges et blanches longent le cadre des trois, des deux côtés.
+- Leur longueur, leur poids et leurs prix ne changent pas. Celles que tu as déjà prennent le nouveau dessin.
+
+━━━━━━━━━━━━━━━━━━━━
+LE TANK
+━━━━━━━━━━━━━━━━━━━━
+- Le tank qu'on transporte est refait au complet, d'après de vraies photos.
+- Il est un peu moins large et moins haut, parce que ses pièces ont leur vraie grosseur. Sa longueur et son poids ne changent pas.
+
+━━━━━━━━━━━━━━━━━━━━
+LE C500
+━━━━━━━━━━━━━━━━━━━━
+- Avec la remorque forestière, le camion garde plus de poids sur ses roues qui tirent. Il devrait mieux coller à la route.
+- Le C500 a son vrai poids : 13 213 kg.
+- Les deux essieux directeurs de sa remorque forestière tournent plus : 27 degrés au lieu de 20. Tu vires plus court.
+
+━━━━━━━━━━━━━━━━━━━━
+LES TRANSMISSIONS
+━━━━━━━━━━━━━━━━━━━━
+- Il n'y a plus de transmissions en double chez le concessionnaire. Chaque boîte est là une seule fois et accepte plus de moteurs.
+- Si ton camion avait une copie « Overdrive 10 », « Overdrive 13 » ou « OD675 », le jeu met une 18 vitesses à la place (une 12 vitesses sur le Western Star 57X). La même boîte que tu avais est encore en vente au garage, sous son nom ordinaire : de 7 800 $ à 14 560 $ du jeu. Sur le C500, quelques-unes coûtent plus cher, jusqu'à 75 000 $.
+- Prix : la boîte 20913A 4.10 est à 60 000 $ et la 20918B 4.30 à 70 000 $.
+
+━━━━━━━━━━━━━━━━━━━━
+LES TRAINS
+━━━━━━━━━━━━━━━━━━━━
+- En convoi, des joueurs voyaient un train arrêté en travers de la route. Les trains ont maintenant 25 wagons au plus et ils apparaissent plus loin des passages à niveau.
+- La circulation apparaît et disparaît plus loin de toi.
+
+━━━━━━━━━━━━━━━━━━━━
+LES REMORQUES À ESSIEU DIRECTEUR
+━━━━━━━━━━━━━━━━━━━━
+- Les pneus qui tournent n'entrent plus dans le cadre ni dans les ailes.
+- Sur la citerne à gaz et sur le col de cygne à quatre essieux, ces roues tournent maintenant très peu.
+- Le train double d'essence de deux fois 53 pieds n'offre plus les coffres qui entraient dans ses pneus.
+- Train double à gaz : le pare-chocs ne traverse plus la plaque d'attelage de la première remorque.
+
+━━━━━━━━━━━━━━━━━━━━
+L'HIVER
+━━━━━━━━━━━━━━━━━━━━
+- Les 21 toits qui restaient un peu verts sont blancs.
+- Trois cabanes de pêche étaient en partie dans la berge : elles sont sur la glace. Des morceaux de glace trop hauts touchent l'eau.
+
+━━━━━━━━━━━━━━━━━━━━
+LA BENNE
+━━━━━━━━━━━━━━━━━━━━
+- Le crochet de chaîne de la remorque ne passe plus à travers la lumière.
+- Deux autres petites pièces qui touchaient une lumière sont corrigées, sur la charrue et sur le camion.
+- Quand la remorque de terre est pleine, son poids appuie sur l'arrière du camion, comme en vrai.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- À télécharger : environ 54 Mo si tu as la 3.0.84.5 (25 modules).
+- Tes autres pièces achetées restent.
+- Tes sauvegardes se chargent comme avant.
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+Bonne route!
+
+ENGLISH
+
+In short: three log trailers redone, a realistic tank, a C500 that holds the road and no more double transmissions.
+The wrecker is now called « 75 t rotator »: its boom winches are rated 60,000 lb.
+
+The log trailers
+- The short one, the long one and the pole trailer are redone.
+- Underneath you see real leaf springs, air bags, brakes, hoses and wires.
+- The short one and the long one have a diamond-plate box on each side.
+- Red and white tape runs along the frame of all three, on both sides.
+- Their length, weight and prices do not change. The ones you already have take the new drawing.
+
+The tank
+- The tank we haul is completely redone from real photos.
+- It is a little narrower and lower, because its parts have their real size. Its length and its weight do not change.
+
+The C500
+- With the log trailer, the truck keeps more weight on its driving wheels. It should hold the road better.
+- The C500 has its real weight: 13,213 kg.
+- The two steering axles of its log trailer turn more: 27 degrees instead of 20. You turn shorter.
+
+Transmissions
+- No more double transmissions at the dealer. Each gearbox is there only once and takes more engines.
+- If your truck had an « Overdrive 10 », « Overdrive 13 » or « OD675 » copy, the game puts an 18-speed in its place (a 12-speed on the Western Star 57X). The same gearbox you had is still sold at the garage, under its ordinary name: $7,800 to $14,560 of game money. On the C500, a few cost more, up to $75,000.
+- Price: the 20913A 4.10 box is now $60,000 and the 20918B 4.30 box $70,000.
+
+Trains
+- In convoy, some players saw a train stopped across the road. Trains now have 25 cars at most and appear farther from level crossings.
+- Traffic appears and disappears farther from you.
+
+Trailers with a steering axle
+- The turning tyres no longer go into the frame or the fenders.
+- On the gas tank and on the four-axle gooseneck, these wheels now turn very little.
+- The double fuel train (twice 53 feet) no longer offers the boxes that went into its tyres.
+- Gas tank double: the bumper no longer cuts through the hitch plate of the first trailer.
+
+Winter
+- The 21 roofs that were still a little green are white.
+- Three fishing huts stood partly in the bank: they are on the ice now. Pieces of ice that were too high touch the water.
+
+The dump truck
+- The trailer's chain hook no longer goes through the light.
+- Two other small parts that touched a light are fixed, on the plow and on the truck.
+- A loaded dirt trailer now leans on the back of the truck, as in real life.
+
+Unchanged
+- Download: about 54 MB if you have 3.0.84.5 (25 modules).
+- All your other bought parts stay.
+- Your saves load as before.
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
+
+Have a good drive!
