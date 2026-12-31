@@ -53,6 +53,23 @@
   },
   "news": [
     {
+      "date": "2026-12-31",
+      "title": "Lanceur 0.9.35 : des fiches techniques, la page « Mods Solo » et une entente à relire",
+      "text": "Rien n'est encore vu par les joueurs : tout ce qui suit devrait marcher comme décrit. Nouveau : dans « Soutiens le Bunker », chaque contenu a sa « Fiche technique », avec ses vrais chiffres. En Solo, la page « Mods Solo » remplace la page « L'Hiver » : tu y trouves l'Hiver, la Physique et la Météo, gratuits tous les trois. Avec ta clé Supporteur et le pack 3.0.84.8 ou plus récent, tu y trouves aussi « Le Soutien ». Tu peux retirer un mod de ton jeu et le remettre sans le télécharger de nouveau. À lire : trois phrases de l'entente des cadeaux ont changé. L'application te la montre une seule fois. Tant que tu n'as pas répondu, tes minutes et tes tirages attendent, et ta série de jours peut s'arrêter après une journée. On ne ramasse aucune donnée de plus. Mieux : en Multijoueur, ta première clé Supporteur s'installe toute seule, le jeu fermé. Il te reste à la cocher dans le gestionnaire de mods du jeu. Dans le jeu, les réglages du Logbook, le Logbook plié et les petits panneaux ont l'allure du livre. L'application met de côté nos vieux mods toute seule, sans rien effacer, et te dit combien de points il reste à régler. Pendant que le jeu roule, elle se repose. Les noms de l'équipe sont réservés : si ton nom Steam en est un, tu entres quand même, et les autres te voient comme « Routier » avec un numéro. Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.",
+      "popup": false
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Overdrive Québec 3.0.84.8 : le pack Soutien refait",
+      "text": "Le pack Soutien est refait. Nouveau look pour la dépanneuse « Rotateur 75 t » et pour le camion à benne, trois remorques à billots plus détaillées, et deux trains doubles à billots de 2 x 53 pieds. En solo, avec le lanceur 0.9.35, le pack prend les moteurs du jeu de base. Ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu. ENGLISH: The support pack is redone. A new look for the « 75 t rotator » wrecker and the dump truck, three log trailers with more details, and two 2 x 53 ft log double trains. In solo, with launcher 0.9.35, the pack takes the base game's engines. Close the game and the launcher, reopen the launcher, then start the game again.",
+      "popup": false,
+      "notes": {
+        "file": "notes/overdrive-3.0.84.8.txt",
+        "sha256": "88a2f17b7f7cc08e8e28b0f5a6b7233c57b5201a2112c4d9cfa69f7ae2cd5a46",
+        "sizeBytes": 4572
+      }
+    },
+    {
       "date": "2026-12-30",
       "title": "Overdrive Québec 3.0.84.7 : mise à jour des fichiers",
       "text": "Une petite mise à jour des fichiers. Deux modules sont mis à jour : Soutien et C500. Tout le monde a les mêmes fichiers. Rien ne change pour te connecter au serveur. Ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu. ENGLISH: A small update of the files. Two modules are updated: Soutien and C500. Close the game and the launcher, reopen the launcher, then start the game again.",
@@ -1614,7 +1631,7 @@
       "sha256": "6a067bd0e89bbb30094594b9dc42c69787c2b2f66fa848c9a8cce1ccf35194b8",
       "sizeBytes": 48262706,
       "required": true,
-      "loadOrder": 70
+      "loadOrder": 69
     },
     {
       "name": "Overdrive Québec — Base",
@@ -1625,7 +1642,7 @@
       "sha256": "d065d63bf24380b949f6fd672c8499c4ff5ea8ea6bd9501fb161c643520b6e13",
       "sizeBytes": 894140,
       "required": true,
-      "loadOrder": 71
+      "loadOrder": 70
     },
     {
       "name": "Overdrive Québec — Remorques (modèles 3D)",
@@ -1636,7 +1653,7 @@
       "sha256": "eddafbfdd5a276861487d10b8ff33c72954c4c5fc66a0e86910e37cf6da908bf",
       "sizeBytes": 75787259,
       "required": true,
-      "loadOrder": 72
+      "loadOrder": 71
     },
     {
       "name": "Overdrive Québec — Remorques",
@@ -1647,7 +1664,7 @@
       "sha256": "f0cd94e3775f3419603e935cad2e898526f247cf01f9366e213a0c9a8b730fcb",
       "sizeBytes": 1026059,
       "required": true,
-      "loadOrder": 73
+      "loadOrder": 72
     },
     {
       "name": "Overdrive Québec — Économie",
@@ -1658,7 +1675,7 @@
       "sha256": "f25362fb1755a7a054c423998e1d349ed464c2ffd29a0abbd2e1041c0bc9116a",
       "sizeBytes": 15090179,
       "required": true,
-      "loadOrder": 74
+      "loadOrder": 73
     },
     {
       "name": "Overdrive Québec — Physique",
@@ -1669,7 +1686,7 @@
       "sha256": "1f7bfca7db56a940b2bd913b9ced7516e7837d00c3ac0e13be678c2261d271fa",
       "sizeBytes": 83894,
       "required": true,
-      "loadOrder": 75
+      "loadOrder": 74
     },
     {
       "name": "Overdrive Québec — Camions",
@@ -1706,14 +1723,15 @@
     },
     {
       "name": "Overdrive Québec — Soutien",
-      "version": "3.0.84.7",
+      "version": "3.0.84.8",
       "source": "direct",
       "fileName": "overdrive-soutien.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.7.scs",
-      "sha256": "e7630a9ae7bee0118a4ee8aa0b7fbb5e1bde8be569c9c7fe6105351a1199e135",
-      "sizeBytes": 143209689,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.8.scs",
+      "sha256": "3ab7b06f9ab1c872059ebb378c7567f39529c26044bc84914aeb1242d89ace1f",
+      "sizeBytes": 198068131,
       "required": true,
-      "loadOrder": 79
+      "loadOrder": 75,
+      "solo": true
     },
     {
       "name": "Overdrive Québec — Peterbilt 389",
@@ -1952,12 +1970,12 @@
   "optionalMods": [
     {
       "name": "Clé Supporteur",
-      "version": "3.0.84.7",
+      "version": "3.0.84.8",
       "source": "direct",
       "fileName": "overdrive-depanneuse-cle.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-depanneuse-cle-3.0.84.7.scs",
-      "sha256": "a2c9b6c301850bc167c96b969760f56b7d47c58f005b34d53b52df66b06558a1",
-      "sizeBytes": 342286,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-depanneuse-cle-3.0.84.8.scs",
+      "sha256": "0d768f6b64ec726c3e56e4922b1e022ef5ac597863d36949a5b63c0f532f946e",
+      "sizeBytes": 381794,
       "required": false,
       "role": "beta_depanneuse",
       "loadOrder": 110,
@@ -1973,7 +1991,8 @@
         "b84a8e1d9102148783e86cb49fb6c9645db4d8dc40547594f4b573e0544494d1",
         "1127c5578ccd5a93496b7a60b0905946a7e2707e8a55e5417e133d94b829d5ee",
         "7f8a73e8005a6c6e109b1db96a6e669eb2cb9177866ed86883db2fad4332514c",
-        "0cbe8f4ba798a10a7b788eb7b3385fe490baee88f10269ed4b2f09944d1ebae8"
+        "0cbe8f4ba798a10a7b788eb7b3385fe490baee88f10269ed4b2f09944d1ebae8",
+        "a2c9b6c301850bc167c96b969760f56b7d47c58f005b34d53b52df66b06558a1"
       ]
     },
     {
@@ -2261,16 +2280,6 @@
     },
     {
       "fileName": "overdrive-hiver.scs",
-      "fromSha256": "a6e7efaeb0a9d5328d58891ecf64cf46faf873a3937e9e1e3f4c3ee28ceb24e8",
-      "fromSizeBytes": 9568530329,
-      "toSha256": "806b3be6a3bf9351bf7e25acf00f1da768fd5d6c9c40e92d3372b0b9ee2a269e",
-      "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-hiver-3.0.84.6.scs.a6e7efaeb0a9d532.odpatch",
-      "sha256": "19e6dcb35ec2c4e57dc3b7fed07bfa9ce3bad923e43c7388512d7e253de5d912",
-      "sizeBytes": 6833567
-    },
-    {
-      "fileName": "overdrive-hiver.scs",
       "fromSha256": "3f19106d6d5e71576e4b32f9b23d0afda3812ad8ceed45bf1132c3f2b377d8ae",
       "fromSizeBytes": 9568282460,
       "toSha256": "806b3be6a3bf9351bf7e25acf00f1da768fd5d6c9c40e92d3372b0b9ee2a269e",
@@ -2281,13 +2290,23 @@
     },
     {
       "fileName": "overdrive-soutien.scs",
+      "fromSha256": "e7630a9ae7bee0118a4ee8aa0b7fbb5e1bde8be569c9c7fe6105351a1199e135",
+      "fromSizeBytes": 143209689,
+      "toSha256": "3ab7b06f9ab1c872059ebb378c7567f39529c26044bc84914aeb1242d89ace1f",
+      "format": "odpatch1",
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.8.scs.e7630a9ae7bee011.odpatch",
+      "sha256": "cff1fbae748d661c7327348cd4c5e521c70e6217df7492bd77a66c18acb7e5d8",
+      "sizeBytes": 86220552
+    },
+    {
+      "fileName": "overdrive-soutien.scs",
       "fromSha256": "fa2bcce981677c569613340683aa040bcf1dd4e1c77d16abe6f128646d4cdf15",
       "fromSizeBytes": 143209609,
-      "toSha256": "e7630a9ae7bee0118a4ee8aa0b7fbb5e1bde8be569c9c7fe6105351a1199e135",
+      "toSha256": "3ab7b06f9ab1c872059ebb378c7567f39529c26044bc84914aeb1242d89ace1f",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.7.scs.fa2bcce981677c56.odpatch",
-      "sha256": "2a0954e62ee451ede8318c17df5de43496224511184cafd6f5cb5d22614775ec",
-      "sizeBytes": 106206
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.8.scs.fa2bcce981677c56.odpatch",
+      "sha256": "55a074ed33ec2d63d4550ed3843f4636d8f05bc93b0b7140f1c3e24f277bbc4b",
+      "sizeBytes": 86228199
     },
     {
       "fileName": "overdrive-camion-389.scs",
@@ -2370,5 +2389,5 @@
       "sizeBytes": 3444408
     }
   ],
-  "serial": 20261231015449
+  "serial": 20261231234532
 }

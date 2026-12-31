@@ -1,0 +1,93 @@
+OVERDRIVE QUÉBEC 3.0.84.8 — NOTES DE MISE À JOUR
+
+Le pack Soutien est refait. Voici ce qui est nouveau.
+
+━━━━━━━━━━━━━━━━━━━━
+LA DÉPANNEUSE « ROTATEUR 75 T »
+━━━━━━━━━━━━━━━━━━━━
+- La grue et tout l'arrière ont un nouveau look, fait d'après de vraies photos.
+- La peinture de la grue brille, les cylindres sont chromés et les crochets sont de vrais crochets.
+- Le réservoir de 300 gallons a ses propres marches et ses lumières.
+- Le devant du camion, sa longueur, sa largeur et son prix ne changent pas.
+
+━━━━━━━━━━━━━━━━━━━━
+LE CAMION À BENNE
+━━━━━━━━━━━━━━━━━━━━
+- La caisse est usée comme une vraie : métal à nu, rouille et peinture écaillée.
+- La remorque pup a sa caisse ronde en dessous et ses marches.
+- La charrue a de grosses côtes, des ressorts et des patins ronds.
+- Le gravier vient d'une vraie photo, avec des pierres sur le dessus.
+
+━━━━━━━━━━━━━━━━━━━━
+LES TROIS REMORQUES À BILLOTS
+━━━━━━━━━━━━━━━━━━━━
+- La courte, la longue et celle à poutre ont plus de détails : écorce, bouts coupés, treuils, câbles, ruban et caoutchouc.
+- Chacune se vend aussi en version galvanisée, au même prix que la version peinte.
+
+━━━━━━━━━━━━━━━━━━━━
+NOUVEAU : DEUX TRAINS DOUBLES À BILLOTS
+━━━━━━━━━━━━━━━━━━━━
+- Deux remorques courtes, ou deux longues : 2 x 53 pieds.
+- Le train mesure 34 mètres et porte 48 tonnes de bois.
+- Tu charges à 6 places et tu livres à 38 places.
+- Tourne large : dans un virage très serré, les deux remorques peuvent se toucher.
+
+━━━━━━━━━━━━━━━━━━━━
+LE PACK SOUTIEN EN SOLO
+━━━━━━━━━━━━━━━━━━━━
+- Il faut le lanceur 0.9.35 ou plus récent.
+- En solo, la dépanneuse et la benne prennent les moteurs du jeu de base ; les moteurs d'Overdrive et leurs sons restent sur le serveur.
+- Le choix : 11 moteurs pour la dépanneuse, 4 pour la benne.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Tes camions et tes remorques prennent le nouveau look tout seuls. Tu gardes toutes tes pièces.
+- Tes sauvegardes se chargent comme avant.
+- Un seul module change : Soutien. Il est plus gros, parce que les modèles sont plus détaillés.
+- À télécharger : environ 87 Mo si tu as la 3.0.84.7.
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+Bonne route!
+
+ENGLISH
+
+The support pack is redone. Here is what is new.
+
+The wrecker « 75 t rotator »
+- The crane and the whole rear have a new look, made from real photos.
+- The crane's paint shines, the cylinders are chromed and the hooks are real hooks.
+- The 300-gallon tank has its own steps and lights.
+- The front of the truck, its length, width and price do not change.
+
+The dump truck
+- The box is worn like a real one: bare metal, rust and chipped paint.
+- The pup trailer has its round-bottom box and its steps.
+- The plow has big ribs, springs and round shoes.
+- The gravel comes from a real photo, with stones on top.
+
+The three log trailers
+- The short one, the long one and the pole trailer have more details: bark, cut ends, winches, ropes, tape and rubber.
+- Each one is also sold galvanised, at the price of the painted one.
+
+New: two log double trains
+- Two short trailers, or two long ones: 2 x 53 feet.
+- The train is 34 metres long and carries 48 tonnes of wood.
+- You load at 6 places and deliver to 38 places.
+- Turn wide: in a very tight turn, the two trailers can touch.
+
+The support pack in solo
+- You need launcher 0.9.35 or newer.
+- In solo, the wrecker and the dump truck take the base game's engines; the Overdrive engines and their sounds stay on the server.
+- The choice: 11 engines for the wrecker, 4 for the dump truck.
+
+Unchanged
+- Your trucks and trailers take the new look by themselves. You keep all your parts.
+- Your saves load as before.
+- One module changes: Soutien. It is bigger, because the models are more detailed.
+- Download: about 87 MB if you have 3.0.84.7.
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
+
+Have a good drive!

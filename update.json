@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "0.9.34",
+  "version": "0.9.35",
   "minimumSupportedVersion": "0.9.28",
   "mandatory": false,
-  "notes": "Nouveau : « Soutien » s'appelle maintenant « Soutiens le Bunker » dans le menu, et il est là aussi en mode Multijoueur. Tu y vois une photo de chaque contenu et la date de fin de ton soutien.",
-  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.34.exe",
-  "sizeBytes": 81829944,
-  "sha256": "d23c35e0a65c697973ad70b8f24fb414b77e27c36317974380c0f58a1a9640e7",
-  "published": "2026-12-30"
+  "notes": "Nouveau : dans « Soutiens le Bunker », chaque contenu a maintenant sa « Fiche technique ». Clique dessus : elle s'ouvre sous la photo.",
+  "url": "https://lameuteqc.com/overdrive/Overdrive-0.9.35.exe",
+  "sizeBytes": 82054289,
+  "sha256": "04efa397f7c52180a2c100ec186e6cdede0f8f39cc21f905f40fb42cc3c14d14",
+  "published": "2026-12-31"
 }
