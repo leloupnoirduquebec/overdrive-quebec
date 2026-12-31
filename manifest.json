@@ -54,6 +54,17 @@
   "news": [
     {
       "date": "2026-12-30",
+      "title": "Overdrive Québec 3.0.84.7 : mise à jour des fichiers",
+      "text": "Une petite mise à jour des fichiers. Deux modules sont mis à jour : Soutien et C500. Tout le monde a les mêmes fichiers. Rien ne change pour te connecter au serveur. Ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu. ENGLISH: A small update of the files. Two modules are updated: Soutien and C500. Close the game and the launcher, reopen the launcher, then start the game again.",
+      "popup": false,
+      "notes": {
+        "file": "notes/overdrive-3.0.84.7.txt",
+        "sha256": "5b0a4a1d4c859242bfd20e68f0217b2a6e30b80fddad61477bc3b545df48c742",
+        "sizeBytes": 1355
+      }
+    },
+    {
+      "date": "2026-12-30",
       "title": "Overdrive Québec 3.0.84.6 : trois remorques à billots refaites, un tank réaliste et un C500 qui colle à la route",
       "text": "Les trois remorques à billots sont refaites, avec de vraies lames, des freins, des boyaux et des fils en dessous. Le tank est refait d'après de vraies photos. La dépanneuse s'appelle maintenant « Rotateur 75 t » : ses treuils de flèche sont cotés 60 000 lb. Avec sa remorque forestière, le C500 garde plus de poids sur ses roues qui tirent, et sa remorque tourne plus court. Il n'y a plus de transmissions en double chez le concessionnaire : si ton camion avait une copie, le jeu met une 18 vitesses à la place (une 12 vitesses sur le 57X), et la même boîte est encore en vente, de 7 800 $ à 14 560 $ du jeu (jusqu'à 75 000 $ pour quelques-unes du C500). En convoi, les trains ne devraient plus rester arrêtés en travers de la route. Les 21 toits qui restaient un peu verts sont blancs. Tes autres pièces achetées restent à toi. Téléchargement : 54 Mo si tu as la 3.0.84.5. Mise à jour : ferme le jeu et le lanceur, rouvre le lanceur, puis relance le jeu.",
       "popup": false,
@@ -1695,12 +1706,12 @@
     },
     {
       "name": "Overdrive Québec — Soutien",
-      "version": "3.0.84.6",
+      "version": "3.0.84.7",
       "source": "direct",
       "fileName": "overdrive-soutien.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.6.scs",
-      "sha256": "fa2bcce981677c569613340683aa040bcf1dd4e1c77d16abe6f128646d4cdf15",
-      "sizeBytes": 143209609,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.7.scs",
+      "sha256": "e7630a9ae7bee0118a4ee8aa0b7fbb5e1bde8be569c9c7fe6105351a1199e135",
+      "sizeBytes": 143209689,
       "required": true,
       "loadOrder": 79
     },
@@ -1915,12 +1926,12 @@
     },
     {
       "name": "Overdrive Québec — C500",
-      "version": "3.0.84.6",
+      "version": "3.0.84.7",
       "source": "direct",
       "fileName": "overdrive-c500.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.6.scs",
-      "sha256": "c4022af9e786d98f7676305a83e0b8fee7d692eeedc6038b154bd2814303e402",
-      "sizeBytes": 179477301,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.7.scs",
+      "sha256": "6574feba0e9cb927091b3afaa090eeeb5aa1264b4d84893b54e8f44dec0063fd",
+      "sizeBytes": 179477369,
       "required": true,
       "loadOrder": 101
     },
@@ -1941,12 +1952,12 @@
   "optionalMods": [
     {
       "name": "Clé Supporteur",
-      "version": "3.0.84.6",
+      "version": "3.0.84.7",
       "source": "direct",
       "fileName": "overdrive-depanneuse-cle.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-depanneuse-cle-3.0.84.6.scs",
-      "sha256": "0cbe8f4ba798a10a7b788eb7b3385fe490baee88f10269ed4b2f09944d1ebae8",
-      "sizeBytes": 327450,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-depanneuse-cle-3.0.84.7.scs",
+      "sha256": "a2c9b6c301850bc167c96b969760f56b7d47c58f005b34d53b52df66b06558a1",
+      "sizeBytes": 342286,
       "required": false,
       "role": "beta_depanneuse",
       "loadOrder": 110,
@@ -1961,24 +1972,26 @@
         "f52e46e610298dcb7a0fec5bfcd7d43328df6c3dc5c66933787d32adcaca82a4",
         "b84a8e1d9102148783e86cb49fb6c9645db4d8dc40547594f4b573e0544494d1",
         "1127c5578ccd5a93496b7a60b0905946a7e2707e8a55e5417e133d94b829d5ee",
-        "7f8a73e8005a6c6e109b1db96a6e669eb2cb9177866ed86883db2fad4332514c"
+        "7f8a73e8005a6c6e109b1db96a6e669eb2cb9177866ed86883db2fad4332514c",
+        "0cbe8f4ba798a10a7b788eb7b3385fe490baee88f10269ed4b2f09944d1ebae8"
       ]
     },
     {
       "name": "Clé C500",
-      "version": "3.0.84.6",
+      "version": "3.0.84.7",
       "source": "direct",
       "fileName": "overdrive-c500-cle.scs",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-cle-3.0.84.6.scs",
-      "sha256": "33e513bd0f49dfcfe2491c68a90dabd414fcd73e322811baa6a0fe9ea0ceeaef",
-      "sizeBytes": 94510,
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-cle-3.0.84.7.scs",
+      "sha256": "746232a61714e17e15da54f7aa91cb47eb19dbb180a3b475e1bdb5bf671b0900",
+      "sizeBytes": 98698,
       "required": false,
       "role": "adm_test",
       "loadOrder": 111,
       "formerSha256": [
         "05346421fdc11559813115e4a1066805c2de779ebdc1d77fa10ab491000e30aa",
         "f4df653c909f0f390f2a470fcf1a9a76010314232a4fcf0e0dc21901a857d2ad",
-        "6c07607d9d9402223bc4ab9ad043b96665f7e91c75cd47f99fd766d5f0af1f66"
+        "6c07607d9d9402223bc4ab9ad043b96665f7e91c75cd47f99fd766d5f0af1f66",
+        "33e513bd0f49dfcfe2491c68a90dabd414fcd73e322811baa6a0fe9ea0ceeaef"
       ]
     }
   ],
@@ -2268,13 +2281,13 @@
     },
     {
       "fileName": "overdrive-soutien.scs",
-      "fromSha256": "cc0147199fd07193cc374737b68be9b2b79f4ce7c745f35e36f76d2884e6ae15",
-      "fromSizeBytes": 128976265,
-      "toSha256": "fa2bcce981677c569613340683aa040bcf1dd4e1c77d16abe6f128646d4cdf15",
+      "fromSha256": "fa2bcce981677c569613340683aa040bcf1dd4e1c77d16abe6f128646d4cdf15",
+      "fromSizeBytes": 143209609,
+      "toSha256": "e7630a9ae7bee0118a4ee8aa0b7fbb5e1bde8be569c9c7fe6105351a1199e135",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.6.scs.cc0147199fd07193.odpatch",
-      "sha256": "87270874befe228f5c7bfaeaf977773a81d00b643e1764ef68e1d8fd03958657",
-      "sizeBytes": 36884794
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-soutien-3.0.84.7.scs.fa2bcce981677c56.odpatch",
+      "sha256": "2a0954e62ee451ede8318c17df5de43496224511184cafd6f5cb5d22614775ec",
+      "sizeBytes": 106206
     },
     {
       "fileName": "overdrive-camion-389.scs",
@@ -2338,24 +2351,24 @@
     },
     {
       "fileName": "overdrive-c500.scs",
-      "fromSha256": "fc86751f3da37f1522a6689c988de40fe715c8c88cc7b8bb727c8be37d4256ac",
-      "fromSizeBytes": 179477472,
-      "toSha256": "c4022af9e786d98f7676305a83e0b8fee7d692eeedc6038b154bd2814303e402",
+      "fromSha256": "c4022af9e786d98f7676305a83e0b8fee7d692eeedc6038b154bd2814303e402",
+      "fromSizeBytes": 179477301,
+      "toSha256": "6574feba0e9cb927091b3afaa090eeeb5aa1264b4d84893b54e8f44dec0063fd",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.6.scs.fc86751f3da37f15.odpatch",
-      "sha256": "5a9450847e43dc744b08e18bcaa7119c23ec3755ea3c0a3b824ec30ca43317d3",
-      "sizeBytes": 3442903
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.7.scs.c4022af9e786d98f.odpatch",
+      "sha256": "6b6870888750ac8ff74a05593d2421ce16cde8bfdc7c0c831fea3f87da2ec22e",
+      "sizeBytes": 63832
     },
     {
       "fileName": "overdrive-c500.scs",
-      "fromSha256": "d0c4612cb34be7184522c96a2f32a85866fe4ee7b1cdca5aea4d58f3479bb99f",
-      "fromSizeBytes": 160435345,
-      "toSha256": "c4022af9e786d98f7676305a83e0b8fee7d692eeedc6038b154bd2814303e402",
+      "fromSha256": "fc86751f3da37f1522a6689c988de40fe715c8c88cc7b8bb727c8be37d4256ac",
+      "fromSizeBytes": 179477472,
+      "toSha256": "6574feba0e9cb927091b3afaa090eeeb5aa1264b4d84893b54e8f44dec0063fd",
       "format": "odpatch1",
-      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.6.scs.d0c4612cb34be718.odpatch",
-      "sha256": "1648c24525fb382d7abc2b4749ca36fd990e2614f136079807ceb54cb7330d80",
-      "sizeBytes": 24746772
+      "url": "https://lameuteqc.com/overdrive/mods/overdrive-c500-3.0.84.7.scs.fc86751f3da37f15.odpatch",
+      "sha256": "f6cdafc8a6bf23febc788e4ca11b52987e4341779645da1e8e74b4a19115f722",
+      "sizeBytes": 3444408
     }
   ],
-  "serial": 20261230223830
+  "serial": 20261231015449
 }

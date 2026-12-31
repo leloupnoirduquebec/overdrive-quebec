@@ -1,0 +1,33 @@
+OVERDRIVE QUÉBEC 3.0.84.7 — NOTES DE MISE À JOUR
+
+Une petite mise à jour des fichiers. Deux modules sont mis à jour : Soutien et C500.
+
+━━━━━━━━━━━━━━━━━━━━
+CE QUI NE CHANGE PAS
+━━━━━━━━━━━━━━━━━━━━
+- Tout le monde a les mêmes fichiers. Rien ne change pour te connecter au serveur.
+- Tous les autres modules sont les mêmes qu'en 3.0.84.6.
+- Aucune pièce de camion ni de remorque n'est retirée.
+- Tes sauvegardes se chargent comme avant.
+- Le lanceur ne change pas : garde celui que tu as.
+- À télécharger : environ 1 Mo si tu as la 3.0.84.6.
+
+Mise à jour : ferme le jeu ET le lanceur, rouvre le lanceur (il installe la mise à jour), puis relance le jeu avant de te reconnecter au serveur.
+
+Bonne route!
+
+ENGLISH
+
+A small update of the files. Two modules are updated: Soutien and C500.
+
+Unchanged
+- Everyone has the same files. Nothing changes for connecting to the server.
+- Every other module is the same as in 3.0.84.6.
+- No truck or trailer part is removed.
+- Your saves load as before.
+- The launcher does not change: keep the one you have.
+- Download: about 1 MB if you have 3.0.84.6.
+
+Update: close the game AND the launcher, reopen the launcher (it installs the update), then start the game again before you reconnect to the server.
+
+Have a good drive!
